@@ -18,3 +18,15 @@ msgstr "{source}（{count}）"
 msgid "Warded by {sources}"
 msgstr "受{sources}庇护"
 
+msgid "Nighon tunnels"
+msgstr "尼根隧道"
+
+msgid "Nighon Tunnels"
+msgstr "尼根隧道"
+
+msgid "Nighon Tunnel"
+msgstr "尼根隧道"
+
+msgid "Mount Nighon"
+msgstr "尼根山"
+
