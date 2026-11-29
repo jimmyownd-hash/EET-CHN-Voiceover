@@ -1,0 +1,68 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgid "Gate network online, what is left of it. One thread still holds. It leads to Hesper."
+msgstr "门网上线了，只剩残存的部分。还有一条线撑着，通向赫斯珀。"
+
+msgid "The gate web is silent. Finish the campaign of Enroth, Antagarich or Jadame to wake it."
+msgstr "门网一片寂静。通关恩洛斯、安塔格里克或贾丹姆的战役，即可唤醒它。"
+
+msgid "Travel between worlds through the Ancients' gates."
+msgstr "穿过古迹之门，往返于各个世界。"
+
+msgid "Enroth · Antagarich · Jadame"
+msgstr "恩洛斯 · 安塔格里克 · 贾丹姆"
+
+msgid "Cloudside · Darkside"
+msgstr "云侧 · 暗面"
+
+msgid "A Kreegan hive world"
+msgstr "克里根人的蜂巢世界"
+
+msgid "A dead hive world"
+msgstr "死寂的蜂巢世界"
+
+msgid "Regions purged"
+msgstr "已肃清的区域"
+
+msgid "Dungeons cleared"
+msgstr "已通关的地下城"
+
+msgid "Gate Mesa · Kreegfall"
+msgstr "门台 · 克里根陨地"
+
+msgid "the Gate Mesa, Kreegfall"
+msgstr "克里根陨地的门台"
+
+msgid "Creep beacon · Kreegfall"
+msgstr "蔓生信标 · 克里根陨地"
+
+msgid "the Creep beacon, Kreegfall"
+msgstr "克里根陨地的蔓生信标"
+
+msgid "Gap mouth · Vharakesh"
+msgstr "裂口 · 瓦拉凯什"
+
+msgid "the Gap mouth, Vharakesh"
+msgstr "瓦拉凯什的裂口"
+
+msgid "The Crown · Vharakesh"
+msgstr "王冠 · 瓦拉凯什"
+
+msgid "the Crown, Vharakesh"
+msgstr "瓦拉凯什的王冠"
+
+msgid "Signal II"
+msgstr "信号二号"
+
+msgid "Signal II · a frozen moon"
+msgstr "信号二号 · 一颗冰封的卫星"
+
+msgid "A faint answer on the web"
+msgstr "门网上的微弱回应"
+
+msgid "A faint answer from far out on the web, beyond any gate the Ancients built."
+msgstr "来自门网远方的微弱回应，远在古迹所建的任何一道门之外。"
+
