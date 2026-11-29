@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgid "The quest items are the host's world's: they stay where they lie"
+msgstr "任务物品属于房主的世界：它们留在原地，不会跟你走"
+
+msgid "Hit points: {hp} / {max}"
+msgstr "生命值：{hp} / {max}"
+
+msgid "{text}\nHit points: {hp} / {max}"
+msgstr "{text}\n生命值：{hp} / {max}"
+
+msgid "{source} ({count})"
+msgstr "{source}（{count}）"
+
+msgid "Warded by {sources}"
+msgstr "受{sources}庇护"
+

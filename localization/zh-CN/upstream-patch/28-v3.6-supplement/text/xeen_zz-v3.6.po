@@ -1,0 +1,56 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgid "Swimming lessons are off. Water Walk scrolls are on, a mere 100 gold."
+msgstr "游泳课停了，水上行走卷轴开卖，区区100金币。"
+
+msgid "{towns} and {last}"
+msgstr "{towns}和{last}"
+
+msgid "The mirror knows you now. Town Portal can bring you here."
+msgstr "镜子认得你了。城镇传送可以把你带到这里。"
+
+msgid "The glass is dark and cold, but it takes the print of your hand. When the Darkside's mirrors wake, this one will know you. They sleep until Castle Kalindra stands whole again. Ellinger, in his tower in Castleview, gathers the Energy Disks that bring it back."
+msgstr "镜面冰冷幽暗，却留下了你的掌印。暗面的镜子苏醒之时，这一面会认得你。它们将沉睡，直到卡琳德拉城堡重新完整。堡景镇塔楼里的埃林格正在收集能让城堡复原的能量盘。"
+
+msgid "The mirror knows you. Touch the mirror of another town, and each will carry you to the other. Mirrors stand in {towns}."
+msgstr "镜子认得你。触碰另一座城镇的镜子，两面镜子便会互相把你送到对方那里。镜子立在{towns}。"
+
+msgid "Where to? The mirrors of {towns} do not know you yet."
+msgstr "去哪儿？{towns}的镜子还不认得你。"
+
+msgid "The Ogres aren't gone yet. Their lair is in the hills to the Northwest of here, up the north river. Their Chieftain directs the throwing from a ledge above the gorge. Kill him and the band breaks."
+msgstr "食人妖还没走光。它们的巢穴在这里西北方的山丘里，沿北边那条河往上走。它们的首领站在峡谷上方的石架上指挥投掷。杀了他，这帮家伙就散了。"
+
+msgid "Swimming lessons? In armour? I gave those up after the third student. What I sell now is a Water Walk scroll: read it and you stroll over the lake like a heron. A mere 100 gold."
+msgstr "游泳课？穿着盔甲？带到第三个学生我就不干了。我现在卖的是水上行走卷轴：念一遍，你就能像苍鹭一样在湖面上溜达。区区100金币。"
+
+msgid "Buy a Water Walk scroll (100 gold)"
+msgstr "购买水上行走卷轴（100金币）"
+
+msgid "There you go. Read it on the bank, not halfway across."
+msgstr "给你。在岸边念，别等走到湖中间再念。"
+
+msgid "A hundred gold. The lake is free; the scroll isn't."
+msgstr "一百金币。湖是免费的，卷轴可不是。"
+
+msgid "Buy the deed (12,000 gold)"
+msgstr "购买地契（12,000金币）"
+
+msgid "Twelve thousand gold in your purse, not a copper less. I take no promises on a bank vault. The King's tax is the King's tax."
+msgstr "钱袋里得有一万二千金币，少一个铜板都不行。我不收银行金库的空头承诺。国王的税就是国王的税。"
+
+msgid "You dig through the rubble and find something the rats missed."
+msgstr "你翻开瓦砾，找到了老鼠没发现的东西。"
+
+msgid "You snuff the lamp. The ward flickers and goes out."
+msgstr "你掐灭了灯。结界闪了几下，熄灭了。"
+
+msgid "You snuff the lamp. The ward thins, but holds."
+msgstr "你掐灭了灯。结界变薄了，但还撑得住。"
+
+msgid "The Ogre Chieftain crashes down, and his band is broken: Captain Nystor will pay for this. A heavy iron key hangs from his belt."
+msgstr "食人妖首领轰然倒下，他的团伙也垮了：尼斯托船长会为此付赏钱。他腰带上挂着一把沉重的铁钥匙。"
+
