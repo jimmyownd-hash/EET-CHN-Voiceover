@@ -1,0 +1,86 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgid "adventurer hired from inn"
+msgstr "从旅店雇来了冒险者"
+
+msgid "adventurer moved to inn"
+msgstr "冒险者已转移到旅店"
+
+msgid "award granted"
+msgstr "已授予成就"
+
+msgid "award removed"
+msgstr "已移除成就"
+
+msgid "burning damage"
+msgstr "灼烧伤害"
+
+msgid "class changed"
+msgstr "职业已更改"
+
+msgid "fall damage"
+msgstr "坠落伤害"
+
+msgid "hard landing"
+msgstr "重重落地"
+
+msgid "inventory full"
+msgstr "物品栏已满"
+
+msgid "inventory sorted"
+msgstr "物品栏已整理"
+
+msgid "item equipped"
+msgstr "已装备物品"
+
+msgid "item granted"
+msgstr "获得物品"
+
+msgid "item identified"
+msgstr "物品已鉴定"
+
+msgid "item moved"
+msgstr "物品已移动"
+
+msgid "item picked up"
+msgstr "已拾取物品"
+
+msgid "item removed"
+msgstr "物品已移除"
+
+msgid "item repaired"
+msgstr "物品已修复"
+
+msgid "item swapped"
+msgstr "已交换物品"
+
+msgid "item unequipped"
+msgstr "已卸下物品"
+
+msgid "landing"
+msgstr "落地"
+
+msgid "lich transformation applied"
+msgstr "已转化为巫妖"
+
+msgid "not enough room to sort"
+msgstr "空间不足，无法整理"
+
+msgid "party member dismissed"
+msgstr "队员已解雇"
+
+msgid "party member recruited"
+msgstr "已招募队员"
+
+msgid "party member replaced from roster"
+msgstr "已从名册替换队员"
+
+msgid "splash"
+msgstr "溅水"
+
+msgid "water damage"
+msgstr "水中伤害"
+
