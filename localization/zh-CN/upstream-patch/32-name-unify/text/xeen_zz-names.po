@@ -1,0 +1,92 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgid "Ogres throw boulders at the boats around Rivercity. Captain Nystor wants them gone."
+msgstr "食人妖向河城周围的船只投掷巨石。尼斯托船长希望除掉它们。"
+
+msgid "Nystor's Mate"
+msgstr "尼斯托的大副"
+
+msgid "Nystor's boats used to run upriver. Then the ogres came."
+msgstr "尼斯托的船以前逆流而上。后来食人妖来了。"
+
+msgid "45 Down: City of Ghosts. Winterkill."
+msgstr "竖 45：幽灵之城。冬杀。"
+
+msgid "The Winterkill"
+msgstr "The 冬杀"
+
+msgid "The Winterkill."
+msgstr "The 冬杀."
+
+msgid "Winterkill"
+msgstr "冬杀"
+
+msgid "Winterkill."
+msgstr "冬杀."
+
+msgid "6 Across: Imprisoned Queen. Kalindra."
+msgstr "横 6：被囚禁的女王。卡琳德拉。"
+
+msgid "Kalindra"
+msgstr "卡琳德拉"
+
+msgid "Kalindra's"
+msgstr "卡琳德拉's"
+
+msgid "Kalindra's."
+msgstr "卡琳德拉's."
+
+msgid "Kalindra."
+msgstr "卡琳德拉."
+
+msgid "Kalindras"
+msgstr "卡琳德拉s"
+
+msgid "Kalindras."
+msgstr "卡琳德拉s."
+
+msgid "Kalindra’s"
+msgstr "卡琳德拉’s"
+
+msgid "Kalindra’s."
+msgstr "卡琳德拉’s."
+
+msgid "Queen Kalindra."
+msgstr "Queen 卡琳德拉."
+
+msgid "The Kalindra"
+msgstr "The 卡琳德拉"
+
+msgid "The Kalindra's"
+msgstr "The 卡琳德拉's"
+
+msgid "The Kalindra's."
+msgstr "The 卡琳德拉's."
+
+msgid "The Kalindra."
+msgstr "The 卡琳德拉."
+
+msgid "The Kalindras"
+msgstr "The 卡琳德拉s"
+
+msgid "The Kalindras."
+msgstr "The 卡琳德拉s."
+
+msgid "The Kalindra’s"
+msgstr "The 卡琳德拉’s"
+
+msgid "The Kalindra’s."
+msgstr "The 卡琳德拉’s."
+
+msgid "The Queen Kalindra"
+msgstr "The Queen 卡琳德拉"
+
+msgid "The Queen Kalindra."
+msgstr "The Queen 卡琳德拉."
+
+msgid "Nystor's Landing"
+msgstr "尼斯托码头"
+

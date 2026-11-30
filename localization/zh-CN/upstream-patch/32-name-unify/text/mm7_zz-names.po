@@ -1,0 +1,11 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgid "West to Tatalia"
+msgstr "向西往泰塔利亚"
+
+msgid "East to Steadwick"
+msgstr "向东往斯坦德威克"
+

@@ -1,0 +1,158 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgid "Begin in Ravensford"
+msgstr "从渡鸦渡口开始"
+
+msgid "Darkmoor"
+msgstr "黑摩尔"
+
+msgid "%31 decided to propose the alliance to the Necromancers’ Guild, and so the party traveled to Shadowspire. The guild was willing to grant them audience and so they soon found themselves before the high guild master, the notorious Lich, Sandro. A troubling sight was he—so long ago had he given up maintenance of his flesh that he appeared as an entirely skeletal form. \n\nSandro heard %31’s request and shortly, replied. “You might think, having lived as long as I have, I might welcome the end days and their resultant oblivion. This is not the case; I cherish my existence.” He waved a bony hand in a gesture of regret. “Unfortunately, this is more immediately imperiled by the Temple of the Sun. They have declared holy war on us. I cannot join you while we battle them.”\n\n“Perhaps we can help,” offered %31.\n\n“Yes, perhaps you can.” Sandro thought a moment. “I have just the idea! Before they sent their troops against us, agents of the temple came here and stole a valuable artifact from us—the Nightshade Brazier. It produces a region of perpetual darkness. While we had it, our vampires could move around Shadowspire both day and night. Now they must hide from the sun. If we had the brazier back, the vampires could defend our lands and free up troops to take against the temple. We would win the war in short order.”\n\nAnd so the party went to the Temple of the Sun in Murmurwoods. Bringing with them Dyson Leland, a former priest of the temple, now turned to the service of the necromancers, they made their way into the temple. Though the temple guardians fought fiercely, in the end they were no match for the skillful battle craft employed against them by %31 and company. The adventurers won the brazier and returned with it to Shadowspire.\n\n“Excellent!” cried Sandro upon their return. “Now we will surely defeat the Temple. Let it never be said that the Necromancers’ Guild does not appreciate services rendered to them. We will join your alliance.”"
+msgstr "%31决定要对死灵法师公会提出结盟的要求，于是和伙伴们一起前往影旋山脉。公会愿意听听他们想说些什么，于是他们来到了恶名昭彰的公会会长——巫妖桑德罗面前。他看起来真是让人感到怪异，他很久以前就已经放弃了自己的肉体，所以看起来完全只剩下一副骨架。\n\n桑德罗听了%31的要求，很快回答道。“你可能会认为我已经活了这么久，反而很欢迎世界末日的到来。其实你错了，我珍惜自己的存在。”他遗憾地挥了挥只剩骨头的手。“很不幸地，还有太阳神殿的事情需要我去烦心。他们对我们开始了一场圣战，当我们在和他们作战的时候，我们没办法加入你们。”\n\n“也许我们可以帮上忙，”%31自告奋勇地说。\n\n“的确，也许你可以帮上忙。”桑德罗思考了片刻说。“我刚想到一个点子！在他们派兵攻打我们之前，他们的探子偷走了我们一样非常珍贵的宝物——龙葵灯炉。它可以制造出一整块完全的黑暗区域。我们只要拥有这个宝物，我们的吸血鬼就可以在白天和黑夜在影旋山脉地区自由自在地移动。现在他们却必须要躲避太阳的照耀。如果我们能够夺回龙葵灯炉，吸血鬼就可以防御我们的阵线，让我们的部队直取对方的老巢。我们很快就可以赢得这次战争的胜利。”\n\n于是，众人前往了低语之森的太阳神殿。他们带着戴森·李蓝，他是一个太阳神殿的前牧师，现在为死灵法师服务。他们进入神庙。尽管神庙的守护者们奋战到底，但最终他们还是无法与战斗技能熟练的%31及其同伴匹敌。冒险者们赢得了龙葵灯炉，并将它带回了影旋山脉。\n\n“太好了！”桑德罗大声称赞道。“现在，我们一定能一举击败太阳神殿了。别听谣言瞎说什么‘为死灵法师公会服务得不到回报’。我们将加入你们的联盟。”"
+
+msgid "Bring the Nightshade Brazier to the Necromancers' Guild leader, Sandro. The Brazier is in the Temple of the Sun."
+msgstr "将龙葵灯炉带给死灵法师公会的领导者桑德罗。龙葵灯炉就在太阳神殿之中。"
+
+msgid "My 'Lords,'  I request your presence at the Mercenary Guild in Tatalia in two weeks to discuss the service you owe an associate of mine, Mr. Malwick.  Failure to adhere to this request could prove most devastating for you and your town.  I look forward to meeting you.  Niles Stantley"
+msgstr "我的'大人们，' 我请求你们两周后驾临泰塔利亚的佣兵公会，讨论你们欠我一位伙伴马尔维克先生的人情。若不遵从这一请求，对你和你的城镇都可能是毁灭性的。期待与你们会面。 奈尔斯·斯坦特利"
+
+msgid "Journal Entry 2nd of January 1057  The Sun guides my feet upon the path to truth  I have been sent by the Grand Temple on a recruitment drive to Tatalia.  We hope to bolster our faith and swell our ranks.  The disciples of the Moon are moving on some great plan. May the Sun stop them in their darkness..."
+msgstr "日记 1057年1月2日 太阳指引我的双脚踏上通往真相之路 我奉大神殿之命前往泰塔利亚进行招募活动。我们希望巩固信仰、壮大队伍。月亮信徒们正在实施某个重大计划。愿太阳在黑暗中阻止他们……"
+
+msgid "Bill of Sale To:  Schmendrick From:  ACME Golem's  We have made the golem parts per your request.  Unfortunately our delivery service has, misplaced these parts for you.  We are not responsible for any errors by the delivery service.  We do however know where your parts were delivered and you can go about recovering them at your leisure.  1 part was delivered to The Barrow Downs 1 part was delivered to Tatalia 1 part was delivered to Avlee 2 parts were delivered to Deyja 2 heads were delivered to Bracada (as we did not know which model you prefered)"
+msgstr "售货单 致： 施门德里克 自： ACME傀儡公司 我们已按你的要求制作好傀儡部件。遗憾的是，我们的送货服务把这些部件给你送错了地方。我们对送货服务的任何失误概不负责。不过我们确实知道你部件被送到了哪里，你可以自行去取回。 1个部件被送往丘陵地 1个部件被送往泰塔利亚 1个部件被送往阿维利 2个部件被送往德加 2个头被送往布拉卡达（因为我们不知道你喜欢哪种型号）"
+
+msgid "Fellow journeman!\n\nNoble Lord Markham organizes a grandiose match on the Emerald island!\nTake your chance to enter the pantheon of the nobles, winning the right to rule the famous castle Harmondale and all it's neighborhoods!\n\nBoats from Steadwick shipping Emerald Island each wednesday, while contest is on the way."
+msgstr "各位同行！\n\n高贵的马卡姆领主将在翡翠岛举办一场盛大的比武！\n抓住机会跻身贵族殿堂吧，获胜者将赢得统治著名的哈莫尼达城堡及其周边全部领地的权利！\n\n比赛期间，每周三都有从斯坦德威克开往翡翠岛的船只。"
+
+msgid "Sandro/Thant's Throne Room"
+msgstr "桑德罗/ 谭特的谒见室"
+
+msgid "Sandro"
+msgstr "桑德罗"
+
+msgid "Jasper"
+msgstr "贾斯珀"
+
+msgid "Free Haven"
+msgstr "自由天堂"
+
+msgid "Thjorgard City"
+msgstr "乔加德城"
+
+msgid "Thjorgard"
+msgstr "乔加德"
+
+msgid "Sturmford City"
+msgstr "斯图姆福德城"
+
+msgid "Sturmford"
+msgstr "斯图姆福德"
+
+msgid "Thronheim City"
+msgstr "索隆海姆城"
+
+msgid "Thronheim"
+msgstr "索隆海姆"
+
+msgid "Yorwick"
+msgstr "约维克"
+
+msgid "Ravensford"
+msgstr "渡鸦渡口"
+
+msgid "Tatalia"
+msgstr "泰塔利亚"
+
+msgid "Avlee"
+msgstr "埃里"
+
+msgid "Jasper Rice"
+msgstr "贾斯珀·莱斯"
+
+msgid "Tatalia has the most drastic climes in Erathia.\nFrom the snow topped mountains to the swamps to the south."
+msgstr "泰塔利亚拥有伊拉西亚最剧烈的气候。\n从白雪覆盖的山峰，到南方的沼泽地。"
+
+msgid "How are you doing?\n[Lawrence bows deeply) I am Master Mark, champion bowman.\nI've won the Annual Avlee Tourney for the past 4 years!\nBut enough of me, how about yourselves?"
+msgstr "你们好。（劳伦斯深深地鞠了一躬）我就是马克大师，天下闻名的神箭手。在过去四年里我一直是埃里箭术大赛的冠军。现在就看你们的了！\n[劳伦斯深深鞠躬] 我是马克大师，冠军弓箭手。\n过去四年我年年赢得埃里年度比武大会的冠军！\n不过别光说我了，你们怎么样？"
+
+msgid "Hail to you. I am Sandro. Thant and I are the high guildmasters of the Necromancers' Guild. With our fortunes diminished in Erathia and Enroth, it could be argued that we speak for the guild worldwide.We have heard that you are envoys from Bastian Loudrin. What is his need of us?"
+msgstr "\"诸位好，我是桑德罗。谭特和我都是贾丹姆死灵法师公会的会长。随着我们在伊拉西亚和恩洛斯的势力减少，可以说我们代表了全世界的死灵法师公会。"
+
+msgid "So, Sandro has asked you to strike a blow against the Sun Temple! Though I hate the guild. I would be willing to help you. Half a serving of revenge is better than none."
+msgstr "这样啊，桑德罗要求你打击太阳神殿！虽然我讨厌公会，但我还是愿意帮助你。报复一部份的仇家总比都不报复要好得多了。"
+
+msgid "So, do we move against the Sun Temple? Shall we get for Sandro his Nightshade Brazier?"
+msgstr "我们要去攻击太阳神殿了吗？我们要去帮桑德罗把龙葵灯炉拿回来了吗？"
+
+msgid "Hah! So both Sandro and Oskar Tyre seek to use me against the other. I have thought of the possibility of this occurring. I believe that if I were to strike against one, it would become impossible for me to strike the other.So I guess we have a choice--help the guild or the temple. Which? I don't know, as my hatred for both is equal. I suppose I'll have to do with a half measure of revenge."
+msgstr "\"哈！原来桑德罗和奥斯卡·提尔都要求你来找我对抗另外一方。我以前就思考过这样的可能性。我认为如果要打击其中一方，就不可能打击另外一方。"
+
+msgid "Avlee is listening, my Lords."
+msgstr "埃里在倾听，各位大人。"
+
+msgid "Greetings.\nI am Alain Hani, Ambassador from Avlee.\nI speak for my country, and my word is Avlee's bond.\nI will always be available for any business you wish to conduct."
+msgstr "你们好。我是阿兰·哈尼，来自埃里的大使。我为我的国家代言，我的话就是埃里的承诺。无论你们要办理什么事务，我随时都在。"
+
+msgid "Ah, Harmondale.\nBefore we conduct business, I would like to say I recently noticed you returned the wrong prisoner from Avlee.\nSuch a remarkable likeness!\nI should execute you, but the war is over, and that would be bad form.\nJust remember that your treachery has been...noted."
+msgstr "啊，哈蒙代尔来的。我已经知道你们把假的囚犯交给了伊拉西亚，这种背叛行为理应处死。可现在战争已经结束了，我们可以不计较你们以前的所作所为，但我们以后再也不会相信你们了。\n在谈正事之前，我要说的是，我最近注意到你们从埃里带回了错误的囚犯。\n真是惊人的相似！\n我本该处决你们，但战争已经结束，那样做有失体统。\n只要记住，你们的背信弃义已被……记下了。"
+
+msgid "Welcome back, my lords.\nErathia and Avlee are at each other's throats again.\nFeeling the heat yet?"
+msgstr "欢迎回来，各位大人。\n伊拉西亚和埃里又吵得不可开交了。\n你们感到压力了吗？"
+
+msgid "Still considering your choice, I see.\nLet me remind you of what's at stake:\n[The Ambassador holds up a finger]The length of the war--The longer it lasts, the better off we'll all be.\nErathia and Avlee will be weaker, and unable to interfere in our affairs.You will be allying with us.\nThere are things we can teach you...Most importantly, YOU WILL CHOOSE THE PATH OF DARKNESS.\nThis choice cannot be withdrawn."
+msgstr "看来你们还在权衡选择。\n让我提醒你们利害攸关之处：\n[大使竖起一根手指] 战争的长短——拖得越久，对我们大家都越有利。\n伊拉西亚和埃里会越来越衰弱，无力干涉我们的事务。你们将与我们结盟。\n我们有些东西可以教给你们……最重要的是，你们将选择黑暗之路。\n这个选择无法收回。"
+
+msgid "My lords, I have been dispatched by the ambassadors from Erathia and Avlee to inform you of Judge Grey's untimely death.\nWe believe it was a heart attack, and there is no reason to suspect foul play.\nHowever, they wish to speak to you at once, and urge you to return to your castle.\nThey have declared a truce until a successor can be found for Judge Grey."
+msgstr "各位大人，我是受伊拉西亚和埃里两国大使的派遣前来，告知你们格雷法官猝然离世的消息。\n我们认为是心脏病发作，没有任何理由怀疑其中有诈。\n不过，他们希望立即与你们交谈，并敦促你们返回城堡。\n在找到格雷法官的继任者之前，他们已经宣布休战。"
+
+msgid "Albert"
+msgstr "阿尔伯特"
+
+msgid "Leland"
+msgstr "李蓝"
+
+msgid "What are you bothering me for? Talk to the Guildmaster, Sandro. He deals with guests. Not me!"
+msgstr "你吵我干什么？去找公会会长桑德罗，他负责应付客人，快滚！"
+
+msgid "The Lost Book of Khel will advance my skills in the dark arts beyond that of even Sandro!\nI am forever in your debt!"
+msgstr "失落的凯尔之书将可以让我的黑暗类魔法技能和桑德罗并驾齐驱，\n我永远感激不尽！"
+
+msgid "There's an artifact that Avlee and Erathia have been fighting over for decades.\nBoth claim it was made by their people, and have lost the thing to raids against one another many times.\nIt isn't even magical--just a trophy.\nFifteen years ago, the trophy was lost during a raid, and no one knows where it went.\nRecently, rumors have been flying, and the hunt's been on to figure out where it went.\nIf they find it--watch out!\nBlood will be spilt."
+msgstr "有一件神器，埃里和伊拉西亚为它争斗了几十年。\n双方都声称那是他们族人制造的，并且都曾多次在相互袭击中丢失过它。\n它甚至不是魔法物品——只是个战利品。\n十五年前，这件战利品在一次袭击中遗失，没人知道它去了哪里。\n最近，流言四起，各方都在展开搜寻，想弄明白它到底去了哪里。\n如果他们找到了它——小心点！\n必将血流成河。"
+
+msgid "City of Steadwick"
+msgstr "斯坦德威克城"
+
+msgid "Nighon"
+msgstr "尼根"
+
+msgid "Korbu"
+msgstr "可布"
+
+msgid "Korbu was the most powerful of the Vampire race.\nOver one hundred years ago, he sought something that our kind cannot accept.\nAbsolution.\nSomehow, Korbu began to experience guilt over the need to feed.\nOr perhaps over the act of feeding itself.\nHe could no longer bear the thought of killing in order to survive.\nMany of our elders argued with him.\nHe decided to find a place where he could ponder his existence.\nThus the Crypt of Korbu was constructed with slave labor in the Ravage Roaming region.\n Korbu has not been heard from since he left.\n"
+msgstr "可布是吸血鬼一族中最强者。\n一百多年前，他渴求我们同类无法接受之物。\n救赎。\n不知怎的，可布开始为必须吸血而内疚。\n又或许是为吸血这件事本身。\n他再也忍受不了为求生而杀戮的念头。\n我们许多长老都劝过他。\n他决定找个地方思索自己的存在。\n于是可布墓穴在残破镇地区由奴隶劳工建造起来。\n可布离开后，便再无音讯。\n"
+
+msgid "Certainly the elemental unrest concerns us greatly. Why one need travel only a short distance north from our temple to see a great maelstrom of unnatural duration and fury. But sadly we have other matters pressing.The sick horror that is the Necromancers' Guild must be blighted from this land! We wage holy war on the evil in Shadowspire. Our entire spirit and power goes into the campaign we wage against Sandro and his minions. Until that is done we cannot entertain participation in your alliance."
+msgstr "元素的骚动的确让我们非常关切。为什么呢？你只要从我们的神庙往北走一小段距离，你就可以看到一个强烈到让人吃惊的漩涡。真可惜，我们目前手上有很紧迫的事情必须处理。\n 死灵法师公会这群该死的寄生虫必须被清除！我们已经对影旋山脉地区的邪恶展开了一场圣战。我们的全心全灵都投入了和桑德罗以及他手下的战斗中。在这工作完成之前，我们无法加入你的联盟。"
+
+msgid "Well, now that things seem to be settled with our little war with the Temple of the Sun. Sandro has said that guild members may turn their attention to other matters. Since arriving in Jadame, I have seen little of it save for the lands of Shadowspire. Say...perhaps you could use my services!"
+msgstr "现在，在我们和太阳神殿之间的争执已经似乎结束的时候，桑德罗说死灵法师公会的成员可以把注意力转移到其它地方去。从我到达贾丹姆大陆之后，我就没有看过除了影旋山脉之外的地区。也许……你们会需要我的帮忙？"
+
+msgid "The Master of Ascension, Dorothy Senjac, can be found in the southeast region of Nighon."
+msgstr "飞升大师道洛希·森加卡就在尼根的东南部。"
+
+msgid "(+20 to all attributes, 20-40 points of Body damage) The great Vampire, Korbu was known to use living men to guard his crypt during daylight hours. Compelled by a spell of enslavement, these sorry souls would walk their rounds carrying these mighty halberds. When Korbu mysteriously vanished, and the slave spell failed, a few of these weapons appeared in the larger world."
+msgstr "（全属性 +20，20-40 点身体伤害）伟大的吸血鬼可布以在白天驱使活人守卫墓穴而闻名。受奴役咒语驱使，这些可悲的灵魂手持这些强大的戟巡行。当可布神秘消失、奴隶咒语失效后，其中一些武器出现在了大千世界。"
+
+msgid "(Vampiric, 20 points of Poison damage, Vampire) At the conclusion of the Vampires' War of the Chalice, Korbu exacted horrific retribution on his defeated enemy, Calden Fain. It is better for the world that knowledge of the necromantic arts which rendered Fain--body and soul--into this living blade, is lost."
+msgstr "（吸血，20 点剧毒伤害，吸血鬼）在吸血鬼圣杯战争结束时，可布对败北之敌卡尔登·费恩施以恐怖的报复。将费恩——连同身体与灵魂——炼成这柄活刃的死灵法术知识已然失传，这对世界而言是件好事。"
+
+msgid "(Regenerates Spell Points, Endurance +70) A mage known as much for frailty of body as for magical prowess, Serendine of Freehaven built this armor to make the most of his strengths and the least of his weaknesses."
+msgstr "（回复法术值，耐力 +70）自由天堂的塞兰丁是一位以体弱与魔法造诣同样著称的法师，他打造了这件护甲，以扬长避短。"
+
+msgid "(of Water, Alchemy skill + 5, Intellect +60, Endurance -20) A lost relic of the Freehaven Alchemists' Guild, until its disappearance, this ring was the signet of the guildmaster. It was meant to be worn only during the mixing of the most powerful potions for it drew much energy from the user."
+msgstr "（水系，炼金术技能 +5，智力 +60，耐力 -20）自由天堂炼金师行会的失落遗物，在消失之前，这枚戒指是行会大师的印戒。它本应只在调配最强大药剂时佩戴，因为它会从佩戴者身上汲取大量能量。"
+
