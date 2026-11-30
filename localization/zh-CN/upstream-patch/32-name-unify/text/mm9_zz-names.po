@@ -3,6 +3,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: zh_CN\n"
 
+msgid "Yes.  My father Roland always told me it's my duty to put my wishes aside, and lookout for the welfare of the people!"
+msgstr "是的。我父亲罗兰德总是告诉我，我的责任是把自己的愿望放在一边，为人民的福祉着想！"
+
 msgid "Kira"
 msgstr "基拉"
 

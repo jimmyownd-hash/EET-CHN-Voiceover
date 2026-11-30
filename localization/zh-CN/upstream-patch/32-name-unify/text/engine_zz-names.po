@@ -24,14 +24,35 @@ msgstr "日记 1057年1月2日 太阳指引我的双脚踏上通往真相之路 
 msgid "Bill of Sale To:  Schmendrick From:  ACME Golem's  We have made the golem parts per your request.  Unfortunately our delivery service has, misplaced these parts for you.  We are not responsible for any errors by the delivery service.  We do however know where your parts were delivered and you can go about recovering them at your leisure.  1 part was delivered to The Barrow Downs 1 part was delivered to Tatalia 1 part was delivered to Avlee 2 parts were delivered to Deyja 2 heads were delivered to Bracada (as we did not know which model you prefered)"
 msgstr "售货单 致： 施门德里克 自： ACME傀儡公司 我们已按你的要求制作好傀儡部件。遗憾的是，我们的送货服务把这些部件给你送错了地方。我们对送货服务的任何失误概不负责。不过我们确实知道你部件被送到了哪里，你可以自行去取回。 1个部件被送往丘陵地 1个部件被送往泰塔利亚 1个部件被送往阿维利 2个部件被送往德加 2个头被送往布拉卡达（因为我们不知道你喜欢哪种型号）"
 
+msgid "My Dear Sulman, Sep 17, 1152\nYou have done well, and I hereby promote you to High Priest of the Second Circle.  There is a sum of gold waiting for you in the hands of Andover Potbello in New Sorpigal that he will turn over to you if you tell him the Sandman sent you and show him the Seal on this letter.  Sandman…I like that.    \nThe handling of the Roland affair was masterful, and I especially liked the snowstorm touch—it really put the Fear in him, didn’t it?  Superstitious fool!  His removal has moved our timetable ahead by at least two years and has spared us the trouble of assassinating him at a more delicate time.  All arrangements are in place. My minions have engineered the recall of Queen Catherine to her homeland in Erathia to attend the funeral of her father.  She will not return this year, and that only leaves her worthless brat Nicolai and that idiot Regent Wilbur Humphrey running things at the palace. \nThe people have begun to sense that something is wrong, that perhaps the gods are angry.  That perhaps…the Ironfists have lost the Mandate of Heaven.  Just a few more disasters and there may well be a full-scale rebellion! And we will be waiting at the breach, ready to step in and tell the sheep what to do and when to do it.  Already our temples spread across the land, offering aid to those displaced by disasters, and comfort to the bereaved...   \nYes.  Remain in New Sorpigal and stay out of sight.  When the time is right you will be contacted and given further instructions.  So take heart, and know that our plan proceeds smoothly and we will be ruling this world soon.  Your position in our hierarchy will be very high!\n--Zenofex"
+msgstr "我亲爱的苏尔曼，1152年9月17日\n你做得很好，我在此晋升你为第二圆环的大祭司。在新索匹格的安德沃·波特贝洛手里有一笔金币等着你，只要你告诉他\"睡魔派你来的\"，并让他看这封信上的印章，他就会把钱交给你。睡魔……我喜欢这个称呼。\n罗兰德一事的处理堪称大师手笔，我尤其喜欢那场暴风雪的陪衬--那真的吓坏了他，不是吗？迷信的蠢货！他的出局让我们的时间表提前了至少两年，也省去了我们在更微妙的时刻刺杀他的麻烦。所有安排都已就位。我的仆从们策划让凯瑟琳女王返回伊拉西亚故土，参加她父亲的葬礼。她今年不会回来，只剩下她那没用的崽子尼古拉和那个白痴摄政威尔伯·汉弗莱在皇宫里管事。\n人们已经开始感觉到有些不对劲，也许众神发怒了。也许……铁拳家族已经失去了天命。只要再多几场灾难，就完全可能爆发全面叛乱！而我们将在缺口处等待，随时准备介入，告诉那群绵羊该做什么、何时去做。我们的神庙已经遍布这片土地，为流离失所的人提供援助，为丧亲之人送去慰藉……\n是的。留在新索匹格，不要抛头露面。时机成熟时自会有人联系你，给你进一步的指示。所以打起精神来，要知道我们的计划进展顺利，我们很快就会统治这个世界。你在我们阶层中的位置将会非常之高！\n--泽诺费克斯"
+
+msgid "I have hidden this letter here hoping it will be found by someone loyal to the Crown.  That I am even able to write it is a miracle--my captors were too stupid to take my writing materials--and I need many more miracles to survive this predicament.  All of my men were lost in the battle against the devils, leaving only Tanir, Ragnar, and myself alive.  Lord Ragnar is in a bad way, and I fear he will not survive the night.  Better for him, perhaps.  Since we have not yet been killed, I'm guessing we are being saved for something special.  Whatever it is, as long as there is life, there is hope.  They will probably carry Tanir and I from this awful place to another awful place to ransom us or torture us for information.  Whatever our fate, you, my loyal subject, must work to ensure the survival of the kingdom and our world.  These devils are a threat much worse than Archibald ever was, and will require the most desperate measures to defeat.  Take those measures, even if it means releasing my evil brother from his tomb of stone.  Above all, seek the advice of the Oracle in Free Haven.  I hear my captors coming down the hall!  Tell my wife and son I love them, and DON'T TRUST SULMAN! He is a traitor.  Good Luck!  --Roland Ironfist, King of Enroth"
+msgstr "我把这封信藏在这里，希望它被某个忠于王室的人发现。我能写出它本身就是个奇迹--我的看守们蠢得连我的书写工具都没收--而要在这困境中活命，我还需要更多的奇迹。我所有的部下都在与恶魔的战斗中阵亡了，只剩下塔尼尔、拉格纳和我还活着。拉格纳领主情况很糟，我担心他熬不过今晚。对他来说，或许这样更好。既然我们还没有被杀，我猜我们是被留作特殊用途。不管那是什么，只要有生命，就有希望。他们很可能会把塔尼尔和我从这个可怕的地方带到另一个可怕的地方，去勒索赎金或拷问情报。无论我们的命运如何，你，我忠诚的子民，必须努力确保王国和我们世界的存续。这些恶魔构成的威胁比阿奇博尔德任何时候都严重得多，需要采取最极端的手段才能击败。采取那些手段，即使那意味着把我邪恶的兄弟从他的石棺中释放出来。最重要的是，去自由天堂寻求先知的建议。我听到看守们走过走廊了！告诉我的妻子和儿子我爱他们，还有，别相信苏尔曼！他是个叛徒。祝好运！ --罗兰德·铁拳，恩洛斯国王"
+
 msgid "Fellow journeman!\n\nNoble Lord Markham organizes a grandiose match on the Emerald island!\nTake your chance to enter the pantheon of the nobles, winning the right to rule the famous castle Harmondale and all it's neighborhoods!\n\nBoats from Steadwick shipping Emerald Island each wednesday, while contest is on the way."
 msgstr "各位同行！\n\n高贵的马卡姆领主将在翡翠岛举办一场盛大的比武！\n抓住机会跻身贵族殿堂吧，获胜者将赢得统治著名的哈莫尼达城堡及其周边全部领地的权利！\n\n比赛期间，每周三都有从斯坦德威克开往翡翠岛的船只。"
 
 msgid "Sandro/Thant's Throne Room"
 msgstr "桑德罗/ 谭特的谒见室"
 
+msgid "Ferris' House"
+msgstr "费里斯的屋子"
+
+msgid "Alice"
+msgstr "埃莉斯"
+
 msgid "Sandro"
 msgstr "桑德罗"
+
+msgid "Steele"
+msgstr "史提尔"
+
+msgid "Stanley"
+msgstr "史坦力"
+
+msgid "Johann"
+msgstr "乔安"
 
 msgid "Jasper"
 msgstr "贾斯珀"
@@ -69,11 +90,29 @@ msgstr "泰塔利亚"
 msgid "Avlee"
 msgstr "埃里"
 
+msgid "The Temple of Baa"
+msgstr "羊鸣庙"
+
 msgid "Jasper Rice"
 msgstr "贾斯珀·莱斯"
 
+msgid "Ferris"
+msgstr "费里斯"
+
+msgid "Alice Ofenhauser"
+msgstr "埃莉斯·奥芬豪斯"
+
 msgid "Tatalia has the most drastic climes in Erathia.\nFrom the snow topped mountains to the swamps to the south."
 msgstr "泰塔利亚拥有伊拉西亚最剧烈的气候。\n从白雪覆盖的山峰，到南方的沼泽地。"
+
+msgid "::You receive a telepathic message:: My…Lords.\nMy name is Archibald Ironfist.\nYou've probably heard of me--it is I who, up until recently, was the ruler of the Pit.\nWith my retirement, I find myself no longer concerned with the affairs of state.\nI know that we were adversaries, but I am forced to ask for your help.\nIn return, I think I can help you.I see that you're on your way to do battle with the devils, and I want to make sure it goes well.\nWith the aid of equipment I have found in my new laboratory, I have discovered that my brother Roland, husband to Queen Catherine of Erathia, remains imprisoned by the devils in their foul, ah, dwelling.Please rescue him!\nNot even I can bear to think of my brother in those conditions!\nTo help you along, I offer this weapon.\nIt was...found by my loyal servant sergeant Piridak, amongst my advisor's personal belongings.\nI hope it helps."
+msgstr "::你们收到一条心灵感应讯息:: 我的……各位大人。\n我叫阿奇博尔德·铁拳。\n你们大概听说过我——直到不久前，我还是深渊的统治者。\n如今我已隐退，不再过问国家事务。\n我知道我们曾是宿敌，但我不得不请求你们的帮助。\n作为回报，我想我也能帮到你们。我看得出你们正要前去与恶魔作战，我希望你们马到成功。\n借助我在新实验室里找到的设备，我发现我的兄弟罗兰德——伊拉西亚凯瑟琳女王的丈夫——仍被恶魔囚禁在他们那肮脏的……呃……居所里。请救出他！\n连我都不忍心去想我兄弟在那里的处境！\n为助你们一臂之力，我奉上这件武器。\n它……是我忠心的仆人皮里达克军士在我顾问的私人物品中找到的。\n希望它能帮上忙。"
+
+msgid "::You receive a telepathic message:: My friends.\nI know you are working with my old advisors, but I must ask for your help one more time.With the aid of equipment I have found in my new laboratory, I have discovered that my brother Roland, husband to Queen Catherine of Erathia, remains imprisoned by the devils in their foul, ah, dwelling.\nI overheard that you're on your way to do battle with them (this equipment really is wonderful), and I want to make sure it goes well.\nMy brother has stolen the key to their leader's chambers, and has hidden it in the beastly cage they're keeping him in.\nPlease rescue him!\nNot even I can bear to think of my brother in those conditions!\nTo help you along, I offer this weapon.\nIt was...found by my loyal servant sergeant Piridak, amongst my advisor's personal belongings.\nI hope it helps."
+msgstr "::你们收到一条心灵感应讯息:: 我的朋友们。\n我知道你们正与我昔日的顾问们合作，但我必须再一次请求你们的帮助。借助我在新实验室里找到的设备，我发现我的兄弟罗兰德——伊拉西亚凯瑟琳女王的丈夫——仍被恶魔囚禁在他们那肮脏的……呃……居所里。\n我听说你们正要前去与他们作战（这设备当真妙不可言），我希望你们马到成功。\n我兄弟偷走了他们首领寝室的钥匙，并把钥匙藏在了囚禁他的那座兽笼里。\n请救出他！\n连我都不忍心去想我兄弟在那里的处境！\n为助你们一臂之力，我奉上这件武器。\n它……是我忠心的仆人皮里达克军士在我顾问的私人物品中找到的。\n希望它能帮上忙。"
+
+msgid "Why do we delay rescuing Alice?\nWho knows what plans the fiend has for this innocent girl?\nLet us replace talk with action and rescue the poor girl at once!"
+msgstr "我们为什么要拖延拯救埃莉斯？\n谁知道那恶魔对这个无辜的女孩打什么主意？\n让我们把空谈换成行动，立刻去营救那个可怜的女孩吧！"
 
 msgid "How are you doing?\n[Lawrence bows deeply) I am Master Mark, champion bowman.\nI've won the Annual Avlee Tourney for the past 4 years!\nBut enough of me, how about yourselves?"
 msgstr "你们好。（劳伦斯深深地鞠了一躬）我就是马克大师，天下闻名的神箭手。在过去四年里我一直是埃里箭术大赛的冠军。现在就看你们的了！\n[劳伦斯深深鞠躬] 我是马克大师，冠军弓箭手。\n过去四年我年年赢得埃里年度比武大会的冠军！\n不过别光说我了，你们怎么样？"
@@ -123,11 +162,17 @@ msgstr "失落的凯尔之书将可以让我的黑暗类魔法技能和桑德罗
 msgid "There's an artifact that Avlee and Erathia have been fighting over for decades.\nBoth claim it was made by their people, and have lost the thing to raids against one another many times.\nIt isn't even magical--just a trophy.\nFifteen years ago, the trophy was lost during a raid, and no one knows where it went.\nRecently, rumors have been flying, and the hunt's been on to figure out where it went.\nIf they find it--watch out!\nBlood will be spilt."
 msgstr "有一件神器，埃里和伊拉西亚为它争斗了几十年。\n双方都声称那是他们族人制造的，并且都曾多次在相互袭击中丢失过它。\n它甚至不是魔法物品——只是个战利品。\n十五年前，这件战利品在一次袭击中遗失，没人知道它去了哪里。\n最近，流言四起，各方都在展开搜寻，想弄明白它到底去了哪里。\n如果他们找到了它——小心点！\n必将血流成河。"
 
+msgid "Too bad you're on the losing side, %02!\nBut listen, I'll tell you anything you want--the Temple of Baa will reign soon no matter what you do!\nJust please don't kill me."
+msgstr "真是不幸，你站在失败的那一方，%02！不过听着，\n但听我说，你想知道什么我都告诉你——无论你们做什么，羊鸣庙都很快就会统治一切！\n只是请别杀我。"
+
 msgid "City of Steadwick"
 msgstr "斯坦德威克城"
 
 msgid "Nighon"
 msgstr "尼根"
+
+msgid "THAT WAS AWESOME!\nYou did it!\nAnd now the single greatest threat to our plans is gone!\nWe will be Kings of the World!\n[Kastore throws his head back and laughs wildly] AHAHAHAHAHA!!!!! Ah ha ha. Yes.\nWell, good job.\nI'll even forgive you for letting that King Roland character go free--we could have used him as a bargaining chip, you know.\n[he shrugs] you probably didn't have a choice, I suppose.\nIn any event, this is a happy day!\n"
+msgstr "太棒了！\n你们做到了！\n如今我们计划的最大单一威胁消失了！\n我们将成为世界之王！\n[卡斯托把头一仰，狂笑道]啊哈哈哈！！！！！！啊哈，哈。对。\n好了，干得不错。\n我甚至会原谅你们放跑那个叫罗兰德的国王——你知道，我们本可以拿他当筹码。\n[他耸耸肩]我猜你们也是别无选择。\n无论如何，今天是个快乐的日子！\n"
 
 msgid "Korbu"
 msgstr "可布"
@@ -138,8 +183,20 @@ msgstr "可布是吸血鬼一族中最强者。\n一百多年前，他渴求我�
 msgid "Certainly the elemental unrest concerns us greatly. Why one need travel only a short distance north from our temple to see a great maelstrom of unnatural duration and fury. But sadly we have other matters pressing.The sick horror that is the Necromancers' Guild must be blighted from this land! We wage holy war on the evil in Shadowspire. Our entire spirit and power goes into the campaign we wage against Sandro and his minions. Until that is done we cannot entertain participation in your alliance."
 msgstr "元素的骚动的确让我们非常关切。为什么呢？你只要从我们的神庙往北走一小段距离，你就可以看到一个强烈到让人吃惊的漩涡。真可惜，我们目前手上有很紧迫的事情必须处理。\n 死灵法师公会这群该死的寄生虫必须被清除！我们已经对影旋山脉地区的邪恶展开了一场圣战。我们的全心全灵都投入了和桑德罗以及他手下的战斗中。在这工作完成之前，我们无法加入你的联盟。"
 
+msgid "You have not found the treasure of the Dread Pirate Stanley!\n"
+msgstr "你还没找到恐怖海盗史坦力的宝藏！\n"
+
 msgid "Well, now that things seem to be settled with our little war with the Temple of the Sun. Sandro has said that guild members may turn their attention to other matters. Since arriving in Jadame, I have seen little of it save for the lands of Shadowspire. Say...perhaps you could use my services!"
 msgstr "现在，在我们和太阳神殿之间的争执已经似乎结束的时候，桑德罗说死灵法师公会的成员可以把注意力转移到其它地方去。从我到达贾丹姆大陆之后，我就没有看过除了影旋山脉之外的地区。也许……你们会需要我的帮忙？"
+
+msgid "Oh sure, we Regnans have to put up with a bit of competition--I'm talking about smugglers, you know--but I understand the Dread Pirate Stanley is putting the clamp on that. Why I understand he kidnapped Arion Hunter's family just so he can pressure the wererat into staying off our turf. "
+msgstr "哦，当然，我们雷格那人得容忍一点竞争——我指的是走私者，你知道的——可我听说恐怖海盗史坦力正在收拾他们。我听说他绑架了艾瑞安·韩特的家人，好胁迫那个鼠人别踏我们的地盘。"
+
+msgid "Stanley's Treasure"
+msgstr "史坦力的财宝"
+
+msgid "YOU ARE HEROES!!!\nYour work against the devils was masterful!\nAnd the rescue of King Roland was as delightful as it was unexpected.\nHistory will never forget your names for doing what you just did!\nI, for one, am very proud to know you.\n"
+msgstr "你们是英雄！！！\n你们对抗恶魔的活儿干得漂亮极了！\n而营救罗兰德国王一事，既出人意料又令人欣喜。\n历史永远不会忘记你们刚刚的作为！\n至少我，非常自豪能认识你们。\n"
 
 msgid "The Master of Ascension, Dorothy Senjac, can be found in the southeast region of Nighon."
 msgstr "飞升大师道洛希·森加卡就在尼根的东南部。"

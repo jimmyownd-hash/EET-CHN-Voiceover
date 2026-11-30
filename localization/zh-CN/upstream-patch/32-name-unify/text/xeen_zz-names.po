@@ -3,14 +3,62 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language: zh_CN\n"
 
+msgid "The Pharaoh's checklist: the four Reflectors at Cloudside's corners; the four Sleepers on the elemental planes; Prince Roland in the bottom of Sheltem's dungeon; the cloud above Darkstone Tower; the Cube and the Scepter at his shrine."
+msgstr "法老的清单：云侧四角的四座反射器；元素位面上的四位沉睡者；谢尔特姆地牢底层的罗兰德王子；暗石塔上方的云；他神殿里的魔方和权杖。"
+
+msgid "The Southern Sphinx, in the Desert of the Sphinx: Prince Roland's amulet opens it. The key to the cloud above Darkstone Tower is inside."
+msgstr "斯芬克斯沙漠里的南方狮身人面像：罗兰德王子的护身符能打开它。通往暗石塔上方云层的钥匙就在里面。"
+
+msgid "Rescued Prince Roland"
+msgstr "救出了罗兰德王子"
+
+msgid "The Dragon Pharaoh's last task: wake the Reflectors and the four Sleepers, free Prince Roland, and bring the Cube and the Scepter to his shrine on the cloud above Darkstone Tower."
+msgstr "龙法老的最后一项任务：唤醒反射器和四位沉睡者，解救罗兰德王子，并把魔方和权杖带到暗石塔上方云端的他的神龛。"
+
+msgid "Prince Roland is free and home with his brother. He gave you the Amulet of the Southern Sphinx: the key to the cloud above Darkstone Tower lies in the Southern Sphinx."
+msgstr "罗兰德王子自由了，已和他的兄弟回到家中。他给了你南方斯芬克斯护身符：暗石塔上方云端的钥匙就在南方斯芬克斯里。"
+
 msgid "Ogres throw boulders at the boats around Rivercity. Captain Nystor wants them gone."
 msgstr "食人妖向河城周围的船只投掷巨石。尼斯托船长希望除掉它们。"
+
+msgid "Prince Roland's amulet. The Southern Sphinx knows it."
+msgstr "罗兰德王子的护身符。南方狮身人面像认得它。"
 
 msgid "Nystor's Mate"
 msgstr "尼斯托的大副"
 
 msgid "Nystor's boats used to run upriver. Then the ogres came."
 msgstr "尼斯托的船以前逆流而上。后来食人妖来了。"
+
+msgid "The plaque reads: Prince Roland's ceremonial armor."
+msgstr "牌匾上写着：罗兰德王子的礼仪盔甲。"
+
+msgid "Prince Roland"
+msgstr "罗兰德王子"
+
+msgid "Prince Roland is held by Alamar in the bottom level of the Castle. Alive, after a fashion. Alamar keeps things."
+msgstr "罗兰德王子被阿拉玛关押在城堡最底层。还活着，算是吧。阿拉玛什么都收藏。"
+
+msgid "The machines at the corners of the other side, the four sleepers on this side, Roland in Sheltem's dungeon, the cloud above Darkstone Tower. Then the Cube and the Scepter, together, at my shrine. Rest where you can."
+msgstr "另一面四个角落的机器，这一面的四位沉睡者，谢尔特姆地牢里的罗兰德，暗石塔上方的云。然后是魔方和权杖，一起放在我的神龛。有地方就歇一歇吧。"
+
+msgid "Now, with the Cube and the Scepter in hand and the enemies of the world out of the way, the destiny of Xeen is in sight. Turn on the four machines in the corners of the other side of the world. Awaken the elemental sleepers on this side. Open the way to the cloud world above Darkstone Tower: Prince Roland and Queen Kalindra are getting married there. Oh, that reminds me. Have you rescued Prince Roland from the bottom of Sheltem's dungeon yet? If you haven't, that's one more little detail."
+msgstr "现在，魔方和权杖已在手，世界的敌人也已清除，辛恩的天命近在眼前。打开世界另一面四个角落的四台机器。唤醒这一面的元素沉睡者。打开通往暗石塔上方云中世界的道路：罗兰德王子和卡琳德拉女王将在那里举行婚礼。哦，这让我想起来。你们把罗兰德王子从谢尔特姆地牢的底层救出来了吗？如果还没有，那又是一个小小的细节。"
+
+msgid "Crodo the Overseer, thin and grey, gets up from his stool. \"Thank you for rescuing me from Darzog's clutches. I didn't know that someone else had received my message. Listen. The man at the King's side is not Prince Roland. I struck him with Dancing Blades and saw what he is: Lord Xeen, an undead general who serves a greater master. Xeen's hideout is just above us in the clouds. You will need the sword the adventurers were working on in the dungeon of Newcastle to defeat Lord Xeen. Ask Artemus for leave to dig it out. The vault's word is 'laboratory'. You must make haste. Xeen plans to summon an army from the Darkside to conquer our world.\" Darzog's ward still holds him, but it is fading. He has strength for one small spell, and he spends it on going home. He touches your hand, says a word, and is gone."
+msgstr "监督者克罗多，又瘦又灰，从凳子上站起来。“谢谢你们把我从达佐格的魔掌中救出来。我不知道还有别人收到了我的信息。听着。国王身边的那个人不是罗兰德王子。我用舞动之刃打了他，看清了他的真身：辛恩领主，一个为更伟大的主人效力的不死将军。辛恩的藏身处就在我们上方的云端。你们需要冒险者们在纽卡斯尔地牢里研究的那把剑，才能击败辛恩领主。去向阿尔忒弥斯请求挖掘许可。密室的口令是‘laboratory’（实验室）。你们必须抓紧。辛恩计划从暗面召唤一支军队来征服我们的世界。”达佐格的禁制仍然束缚着他，但正在减弱。他还有力量施展一道小法术，他用它回了家。他碰了碰你的手，说了一个词，然后消失了。"
+
+msgid "\"You have no idea what you have broken.\" Lord Xeen falls, and the face he wore at court, Prince Roland's, slides off him like wet paper."
+msgstr "“你们不知道自己毁掉了什么。”辛恩领主倒下了，他在宫廷里戴的那张脸，罗兰德王子的脸，像湿纸一样从他身上滑落。"
+
+msgid "The coffin's lid slides back and a man sits up, blinking. \"Allow me to introduce myself. I am Prince Roland, brother to King Burlock. I must thank you for freeing me from that stasis chamber Alamar put me in. Queen Kalindra and I are destined to marry on the cloud world above Darkstone Tower. You hold the key to the Tower, but you will need a key to open the way to the cloud world above it. That key can be found in the Southern Sphinx on the other side of the world. I have here the Amulet of the Southern Sphinx. Take it. I must return to my brother and prepare for the wedding.\""
+msgstr "棺材的盖子滑开，一个男人坐起身来，眨着眼睛。“请允许我自我介绍。我是罗兰德王子，伯洛克国王的兄弟。我必须感谢你们把我从阿拉玛关我的静滞舱里放出来。卡琳德拉女王和我注定要在暗石塔上方的云中世界结婚。你们持有塔的钥匙，但还需要一把钥匙来打开通往它上方云中世界的路。那把钥匙在世界另一面的南方斯芬克斯里。我这里有南方斯芬克斯护身符。拿着它。我必须回到我兄弟那里，准备婚礼。”"
+
+msgid "The Sphinx's stone eyes find Roland's amulet. Its jaw opens on a stair."
+msgstr "斯芬克斯的石眼找到了罗兰德的护身符。它的下颌张开，露出一道楼梯。"
+
+msgid "The Dragon Pharaoh sets the Cube of Power in one hand of the shrine and the Scepter in the other. \"Let the two faces of Xeen be one world again.\" Far off, four sleepers answer at once. The sky turns over, and for a moment you see both faces of Xeen together: a whole world, close to its sun. When you can see again there is a pavilion on the cloud, Prince Roland and Queen Kalindra under it, and the Pharaoh, looking pleased with himself, reading the vows."
+msgstr "龙法老把力量魔方放在神龛的一只手中，把权杖放在另一只手中。“愿辛恩的两面再次合为一个世界。”远方，四位沉睡者同时回应。天空翻转，有那么一刻，你们同时看到了辛恩的两面：一个完整的世界，靠近它的太阳。当你们重新能看见时，云上有一座凉亭，罗兰德王子和卡琳德拉女王站在其下，法老得意洋洋地宣读着誓词。"
 
 msgid "45 Down: City of Ghosts. Winterkill."
 msgstr "竖 45：幽灵之城。冬杀。"
@@ -42,12 +90,6 @@ msgstr "卡琳德拉's."
 msgid "Kalindra."
 msgstr "卡琳德拉."
 
-msgid "Kalindras"
-msgstr "卡琳德拉s"
-
-msgid "Kalindras."
-msgstr "卡琳德拉s."
-
 msgid "Kalindra’s"
 msgstr "卡琳德拉’s"
 
@@ -69,12 +111,6 @@ msgstr "The 卡琳德拉's."
 msgid "The Kalindra."
 msgstr "The 卡琳德拉."
 
-msgid "The Kalindras"
-msgstr "The 卡琳德拉s"
-
-msgid "The Kalindras."
-msgstr "The 卡琳德拉s."
-
 msgid "The Kalindra’s"
 msgstr "The 卡琳德拉’s"
 
@@ -89,4 +125,7 @@ msgstr "The Queen 卡琳德拉."
 
 msgid "Nystor's Landing"
 msgstr "尼斯托码头"
+
+msgid "Sheltem is gone, and Corak with him. At the Pharaoh's shrine the Scepter and the Cube woke the Ancients' last design: the Cloudside and the Darkside are one land under one sky. Prince Roland and Queen Kalindra are wed above the clouds, and the people of Xeen will long tell of the adventurers who made their world whole."
+msgstr "谢尔特姆走了，柯拉克也随他而去。在法老的神殿，权杖与魔方唤醒了远古者最后的设计：云侧和暗面合为一片土地，同在一片天空之下。罗兰德王子和卡琳德拉女王在云上成婚，辛恩的人民将长久传颂那些让他们的世界重归完整的冒险者。"
 
