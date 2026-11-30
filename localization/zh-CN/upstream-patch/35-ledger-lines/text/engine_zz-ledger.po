@@ -1,0 +1,11 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgid "There you are: the Ledger of Teachers of {continent}. Every trainer is now in your journal's notes."
+msgstr "给，这就是{continent}的导师名册。每一位导师都已记入你日志的笔记。"
+
+msgid "That's more gold than you carry, friend."
+msgstr "朋友，你身上的金币不够。"
+
