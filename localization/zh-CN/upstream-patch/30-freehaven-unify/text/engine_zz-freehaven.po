@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgid ""
+"Even in the freeport of Ravenshore, some goods must avoid official eyes. Such usually pass through this secluded cove in the care of the wererat smugglers."
+msgstr "即使在渡鸦海滨的自由天堂之中，有些货物也必须要躲避官方的眼光。这些货物通常会经由这个洞穴来到鼠人走私者的手中。"
+
+msgid "Free Haven"
+msgstr "自由天堂"
+
+msgid ""
+"(Regenerates Spell Points, Endurance +70) A mage known as much for frailty of body as for magical prowess, Serendine of Freehaven built this armor to make the most of his strengths and the least of his weaknesses."
+msgstr "（回复法术值，耐力 +70）自由天堂的塞兰丁是一位以体弱与魔法造诣同样著称的法师，他打造了这件护甲，以扬长避短。"
+
+msgid ""
+"(of Water, Alchemy skill + 5, Intellect +60, Endurance -20) A lost relic of the Freehaven Alchemists' Guild, until its disappearance, this ring was the signet of the guildmaster. It was meant to be worn only during the mixing of the most powerful potions for it drew much energy from the user."
+msgstr ""
+"（水系，炼金术技能 +5，智力 +60，耐力 -20）自由天堂炼金师行会的失落遗物，在消失之前，这枚戒指是行会大师的印戒。它本应只在调配最强大药剂时佩戴，因为它会从佩戴者身上汲取大量能量。"
+
