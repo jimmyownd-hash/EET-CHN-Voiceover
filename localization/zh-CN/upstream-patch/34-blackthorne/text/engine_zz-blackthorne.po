@@ -1,0 +1,32 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgid "Rescued Cauri Blackthorne."
+msgstr "救出考瑞·布莱克索恩。"
+
+msgid "Find Cauri Blackthorne then return to Dantillion in Murmurwoods with information of her location."
+msgstr "找到考瑞·布莱克索恩。提示：大家只知道她最后一次拜访过的人是低语之森的丹提理安，从此之后便杳无音信。"
+
+msgid "Blackthorne Estate"
+msgstr "布莱克索恩的豪宅"
+
+msgid "The Merchant Council had sent our greatest warrior, Cauri Blackthorne, to consult with the Sun Temple priests about the disasters that have struck all of Jadame.Cauri left for the Temple of the Sun in Murmurwoods shortly after rumors of the cataclysms were heard here in Alvar.\nShe was to return after consulting the priests.\nWe are very concerned that she has not returned.As for your promotion, only Cauri can accurately test your skills and assess your worthiness for promotion.\nIf you find her, provide her with any assistance she may need and return here with news of her status and location."
+msgstr "商团议会已经派出了我们最强悍的战士，考瑞·布莱克索恩来和太阳神殿讨论即将降临贾丹姆大陆的大灾难。\n考瑞在来到阿尔瓦并听说了大灾变的谣言后，就动身前往低语之森。她在和牧师们讨论过后，应该要赶快回来。我们很担心她至今尚未归来的原因。\n至于你所关心的晋升问题，只有考瑞拥有足够的资格测试你的能力和技巧。如果你找到了她，你应该要提供她相关的协助，并且告诉我们她的状况和目前的情形。"
+
+msgid "Cauri Blackthorne"
+msgstr "考瑞·布莱克索恩"
+
+msgid "This is the home of Cauri Blackthorne, greatest Dark Elf warrior.\nShe is currently out, working for the Merchant Council of Alvar.\nPerhaps you should consult them as to her whereabouts."
+msgstr "这是考瑞·布莱克索恩的家，她是最伟大的黑暗精灵战士。她目前不在这里，正在替阿尔瓦商人公会工作。也许你应该去找他们，问问看她人在哪里。"
+
+msgid "Cauri Blackthorne was here well over a week ago, maybe longer.\nShe had asked us many questions about the elemental incursions.\nWe provided her with what information we had here.\nShe said she would return to Alvar with the information.\nBefore she left, we asked her if she could do a favor for us.\nWe asked her if she could check on a group of pilgrims that were traveling to the old Druid Circle of Stone to the northeast of here.\nShe assured us that she would check in on them on her way back to Alvar."
+msgstr "考瑞·布莱克索恩大概在一周之前出现在这边。她问了我们很多有关元素界入侵的问题。我们提供了她这边所有的情报。她说她将会带着这些情报回到阿尔瓦。在她离开之前，我们请她帮我们个小忙。我们请她替我们查查看一群前往此地东北方的德鲁伊圣石圈的信徒下场如何。她答应我们在回到阿尔瓦之前，一定会先看看那个地方。"
+
+msgid "Blackthorne Residence"
+msgstr "布莱克索恩的居所"
+
+msgid "You cannot be promoted until we know where Cauri Blackthorne is!\nLocate her, and she will promote you.\nAfter she is found and has retuned to the Merchant Guild, I will be glad to promote any Dark Elves in your party to Patriarch."
+msgstr "在你找到考瑞·布莱克索恩之前，你不能够获得晋升！找到她，她就会让你晋升。在你找到她，回到商人公会之后，我很愿意帮你队伍中的任何黑暗精灵晋升为黑暗精灵长。"
+
