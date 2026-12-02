@@ -1,0 +1,205 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgid "Alister drinks, shrinks out of his robes, and is a small green lizard."
+msgstr "阿利斯特喝了药水，从长袍里缩了出来，变成一只绿色的小蜥蜴。"
+
+msgid "Bronze Boots"
+msgstr "青铜靴"
+
+msgid "Bronze Chainmail"
+msgstr "青铜锁甲"
+
+msgid "Bronze Helmet"
+msgstr "青铜头盔"
+
+msgid "Built from thick leather and reinforced with iron, these boots are designed to endure the unforgiving terrain of the desert. Their worn soles have crossed countless dunes, and the little sun charm is said to guide lost travelers home before the sands swallow their tracks."
+msgstr "这双靴子以厚皮革制成，并用铁加固，专为沙漠的严酷地形而造。磨损的靴底踏过无数沙丘，上面那枚小小的太阳护符，据说能在流沙抹去足迹之前，把迷路的旅人引回家。"
+
+msgid "Carved from sturdy timber and bound with strips of leather, this helmet provides basic protection against blows to the head. While unlikely to withstand a powerful strike, it is certainly preferable to facing an angry orc bareheaded."
+msgstr "这顶头盔以结实的木料雕成，用皮条捆扎，能提供最基本的头部防护。它多半挡不住重击，但总好过光着脑袋面对暴怒的兽人。"
+
+msgid "Coral Leather Armor"
+msgstr "珊瑚皮甲"
+
+msgid "Coral Leather Boots"
+msgstr "珊瑚皮靴"
+
+msgid "Coral Leather Helmet"
+msgstr "珊瑚皮盔"
+
+msgid "Crafted from overlapping bronze scales fastened together with a network of iron chainmail, this armor provides dependable protection against the weapons of common brigands and lesser monsters. Though bronze is softer than iron, its resistance to corrosion makes it a favored choice among adventurers who spend more time exploring damp dungeons than visiting blacksmiths."
+msgstr "这副护甲用相互重叠的青铜鳞片和铁锁甲网络编缀而成，足以抵挡普通强盗和低阶怪物的兵刃。青铜虽比铁软，却耐腐蚀，因此深受那些常泡在潮湿地城、很少去铁匠铺的冒险者青睐。"
+
+msgid "Crafted from sturdy leather and reinforced with overlapping layers of polished pearl scales, this unusual armor is a common sight among Rivercity's merchants and river travelers. Its shimmering surface is said to bring good fortune, although most experienced adventurers would gladly trade a little luck for a thicker layer of protection."
+msgstr "这件不寻常的护甲以结实的皮革制成，外面加固了层层打磨过的珍珠鳞片，在河城的商人和河上旅客中十分常见。它闪闪发光的表面据说能带来好运，不过大多数老练的冒险者宁愿拿一点运气，换一层更厚的防护。"
+
+msgid "Crystalwoven Leather Armor"
+msgstr "晶织皮甲"
+
+msgid "Crystalwoven Leather Boots"
+msgstr "晶织皮靴"
+
+msgid "Crystalwoven Leather Cap"
+msgstr "晶织皮帽"
+
+msgid "Decorated with fragments of red coral and small seashells, this peculiar helmet is believed to have originated from the coastal villages of Xeen. Its coral plates possess a faint protective enchantment, although most seasoned warriors would still prefer a sturdy iron helmet."
+msgstr "这顶奇特的头盔缀满红珊瑚碎片和小贝壳，据信源自Xeen沿海的渔村。珊瑚片带有微弱的防护魔力，不过大多数身经百战的战士仍然更愿意戴一顶结实的铁盔。"
+
+msgid "Decorated with lapis lazuli and lined with the thick fur of northern beasts, this helmet keeps its wearer remarkably warm even in the fiercest winter storms. The chainmail veil provides additional protection against icy winds, flying arrows, and unwanted conversations with strangers."
+msgstr "这顶头盔镶嵌青金石，内衬北方野兽的厚毛皮，即使在最凶猛的暴风雪中也能让佩戴者保持温暖。锁甲面帘能额外抵御刺骨寒风、飞来的箭矢，以及陌生人的搭讪。"
+
+msgid "Decorated with shimmering pearl scales and small river shells, this broad hat is particularly fashionable among Rivercity's more adventurous merchants. While it offers reasonable protection against the elements, its greatest achievement is making even the poorest fisherman look like a wealthy sea captain."
+msgstr "这顶宽檐帽缀着闪亮的珍珠鳞片和小河贝，在河城较为爱冒险的商人之间尤其时髦。它对风吹日晒有一定的防护，但最了不起的成就，是能让最穷的渔夫看起来像个富有的海上船长。"
+
+msgid "Earth Reflector"
+msgstr "土系反射器"
+
+msgid "Fashioned from enchanted glass shards bound to weathered leather with sturdy cords, this unusual armor combines the flexibility of hide with the mysterious properties of crystalline glass. Though seemingly fragile, its shimmering plates are remarkably resilient, leading some scholars to believe that the secrets of its construction have been lost for centuries."
+msgstr "这副不寻常的护甲用附魔玻璃碎片和结实的绳索缀在饱经风霜的皮革上，兼具兽皮的柔韧与晶体玻璃的神秘特性。它看似易碎，闪亮的甲片却出奇坚韧，让一些学者相信，它的制作秘法已经失传了几个世纪。"
+
+msgid "Fashioned from hardened wood and reinforced with leather straps, this armor offers modest protection without the burden of heavy metal plates. Though crude in appearance, it has saved many an adventurer from an untimely end at the hands of goblins and other lesser creatures."
+msgstr "这副护甲以硬化的木材制成，用皮带加固，不必背负沉重的金属甲片，却能提供适度的防护。它外表粗糙，却救过无数冒险者的命，让他们不至于死在地精和其他低阶生物手里。"
+
+msgid "Fashioned from layers of hardened leather interwoven with fragments of shimmering crystal, this unusual armor is commonly associated with wanderers of the Fairy Forest. The delicate-looking shards offer surprising protection, although their tendency to catch the sunlight makes hiding among the trees rather difficult."
+msgstr "这副不寻常的护甲用层层硬化皮革夹织闪亮的水晶碎片制成，常与仙灵森林的流浪者联系在一起。这些看似脆弱的碎片提供了出人意料的防护，只是它们爱反射阳光，躲进树丛里就难了。"
+
+msgid "Fashioned from overlapping coral plates and the hides of strange sea creatures, this unusual armor is a common sight among coastal adventurers. The coral retains a faint trace of its natural magic, offering slightly better protection than ordinary leather, though hardly enough to withstand a determined sword thrust."
+msgstr "这副不寻常的护甲用相互重叠的珊瑚片和奇异海兽的皮制成，在沿海冒险者中十分常见。珊瑚还残留着一丝天然魔力，防护比普通皮革略好一些，但也仅仅够勉强挡住一记坚决的刺剑。"
+
+msgid "Fashioned from overlapping pieces of weathered leather and bound together with sturdy cords, this vest has clearly seen more roads than workshops. Its numerous patches and crude repairs suggest a long life of adventure, though whether they speak of experience or poor judgment is anyone's guess."
+msgstr "这件背心由层层叠叠的风化皮革用结实的绳索缝合而成，显然走过的路比待过的作坊多得多。满身的补丁和粗糙的修补说明它久经冒险，至于那是经验的象征还是判断失误的证据，就只有天知道了。"
+
+msgid "Forged from iron links and reinforced with plates of deep-blue lapis lazuli, this heavy chainmail is lined with thick fur to withstand the bitter cold around Winterkill. Local hunters claim the fur comes from slain Snow Beasts, although few are willing to explain how they managed to kill one."
+msgstr "这件沉重的锁甲以铁环锻成，嵌有深蓝色的青金石片，内衬厚毛皮，足以抵御冬杀镇一带的严寒。当地猎人声称毛皮来自被杀死的雪兽，但很少有人愿意解释他们是怎么杀死一头的。"
+
+msgid "Forged from scraps of battered sheet metal and reinforced with crude iron links, this armor offers more protection than its appearance might suggest. Though heavy, noisy, and far from comfortable, it remains a popular choice among mercenaries who value survival over elegance."
+msgstr "这副护甲用破旧的铁皮碎片锻造，再用粗糙的铁环加固，防护比它的外表看起来要强。它沉重、嘈杂、很不舒服，却依然是那些看重生存胜过优雅的佣兵们的首选。"
+
+msgid "Frostbound Boots"
+msgstr "冰缚靴"
+
+msgid "Frostbound Chainmail"
+msgstr "冰缚锁甲"
+
+msgid "Frostbound Helmet"
+msgstr "冰缚头盔"
+
+msgid "Glass Leather Armor"
+msgstr "玻璃皮甲"
+
+msgid "Glass Leather Boots"
+msgstr "玻璃皮靴"
+
+msgid "Glass Leather Helmet"
+msgstr "玻璃皮盔"
+
+msgid "It was Alister, until he drank the egg. The lizard flicks its tongue and keeps its opinion to itself."
+msgstr "它本来是阿利斯特，直到他喝下了那枚蛋。蜥蜴吐了吐舌头，没有发表意见。"
+
+msgid "Made from hardened leather scraps and reinforced with whatever materials its owner could find, this humble helmet offers modest protection against the dangers of the open road. The small bone ornament is said to bring good fortune, although its previous owner apparently had little use for it."
+msgstr "这顶简陋的头盔用硬化的皮革碎片制成，又用主人能找到的各种材料加固，能对荒野道路上的危险提供适度防护。上面的小骨饰据说能带来好运，不过它之前的主人显然没怎么用上。"
+
+msgid "Pearlscale Leather Armor"
+msgstr "珠鳞皮甲"
+
+msgid "Pearlscale Leather Boots"
+msgstr "珠鳞皮靴"
+
+msgid "Pearlscale Leather Hat"
+msgstr "珠鳞皮帽"
+
+msgid "Reinforced with jagged crystal shards and bound together with sturdy cords, these boots offer protection against the tangled roots and thorny undergrowth of the Fairy Forest. Their faintly shimmering surfaces are quite beautiful, though they make a poor choice for anyone hoping to sneak past the forest's inhabitants."
+msgstr "这双靴子以锋利的水晶碎片加固，用结实的绳索缚在一起，能抵御仙灵森林里盘根错节的树根和多刺的灌木丛。它们表面微微闪光，相当漂亮，但想要悄悄溜过森林居民的人最好别穿。"
+
+msgid "Reinforced with rusted metal plates and crude chain links, these heavy boots offer reasonable protection against blades, rocks, and the occasional goblin bite. Their thunderous footsteps make stealth nearly impossible, but few enemies would mistake their wearer for an unarmed traveler."
+msgstr "这双沉重的靴子用锈蚀的金属片和粗糙的锁环加固，对刀刃、石块和偶尔的地精啃咬有相当的防护。它们走起路来脚步声震天响，几乎不可能潜行，但很少有敌人会把穿着它们的人当成手无寸铁的旅人。"
+
+msgid "Sandstrider Boots"
+msgstr "沙行者靴"
+
+msgid "Sandstrider Chainmail"
+msgstr "沙行者锁甲"
+
+msgid "Sandstrider Helmet"
+msgstr "沙行者头盔"
+
+msgid "Sheet Metal Boots"
+msgstr "铁皮靴"
+
+msgid "Sheet Metal Chainmail"
+msgstr "铁皮锁甲"
+
+msgid "Sheet Metal Helmet"
+msgstr "铁皮头盔"
+
+msgid "Shrine of Ultimate Evil. The walls seem to lean on it, and dust runs from the ceiling. Whoever breaks it will be thrown out of the dungeon. Destroy?"
+msgstr "至恶神龛。四壁仿佛都向它倾斜，灰尘从天花板上簌簌落下。谁打碎了它，就会被扔出这座地城。要摧毁吗？"
+
+msgid "The Reflector hums quietly. Behind its glass the water starts to run, backwards for a moment, then thinks better of it."
+msgstr "反射器轻声嗡鸣。玻璃后面，水开始流动，倒流了片刻，然后又觉得不妥，停了下来。"
+
+msgid "The royal treasury is bare: what it held went to the Mayor with the gremlins' apology."
+msgstr "王室的金库空了：里面的东西连同地精的道歉一起，都交给了镇长。"
+
+msgid "The throne of chairs is empty. The royal treasury is bare: what it held went to the Mayor with the gremlins' apology."
+msgstr "椅子堆成的王座空着。王室的金库空了：里面的东西连同地精的道歉一起，都交给了镇长。"
+
+msgid "These colorful boots are reinforced with thin coral plates and adorned with shells and dried seaweed. A lingering trace of ocean magic strengthens the otherwise fragile material, providing modest protection against the hazards of an adventurer's travels."
+msgstr "这双色彩鲜艳的靴子用薄薄的珊瑚片加固，缀有贝壳和干海草。一丝残留的海洋魔力强化了原本脆弱的材质，能对冒险旅途中的种种危险提供适度防护。"
+
+msgid "These crude boots combine hardened wooden plates with worn leather, offering protection against rough terrain and careless sword swings. Their constant creaking may betray an adventurer's approach, but at least the splinters stay on the outside."
+msgstr "这双粗糙的靴子把硬化的木片与磨旧的皮革拼在一起，能抵御崎岖的地形和不留神的剑锋。它们不停地吱嘎作响，也许会暴露冒险者的行踪，但至少木刺是留在外面的。"
+
+msgid "These finely crafted boots feature translucent glass plates secured over supple leather, offering an unusual balance of protection and mobility. Their shimmering surfaces catch even the faintest light, making them a favorite among wandering mystics and a poor choice for anyone hoping to sneak past a sleeping dragon."
+msgstr "这双做工精细的靴子在柔软的皮革上覆有半透明的玻璃片，在防护与灵活之间取得了不寻常的平衡。它们闪亮的表面连最微弱的光都能捕捉，因此深受云游的神秘学者喜爱，却不适合想溜过沉睡巨龙的人。"
+
+msgid "These heavy boots combine iron chainmail, reinforced leather, and thick animal fur to protect against the frozen wilderness surrounding Winterkill. Their sturdy soles provide excellent footing on snow and ice, though they do little to help an adventurer outrun whatever made those enormous footprints."
+msgstr "这双沉重的靴子结合了铁锁甲、强化皮革和厚厚的兽毛，能抵御冬杀镇周围冰封的荒野。结实的靴底在冰雪上也有极佳的抓地力，只是帮不了冒险者去逃离那些留下巨大脚印的东西。"
+
+msgid "These heavy leather boots are reinforced with bronze plates and thick metal toe caps, offering reliable protection against sharp rocks and wandering blades. Experienced adventurers claim they are particularly useful when kicking down doors, though most locksmiths strongly disagree."
+msgstr "这双沉重的皮靴用青铜片和厚实的金属靴头加固，能可靠地抵御尖锐的岩石和游荡的刀锋。经验丰富的冒险者声称，踹门的时候它们特别好用，不过大多数锁匠对此强烈反对。"
+
+msgid "These sturdy leather boots are adorned with pearl scales and seashell charms, a tradition said to have originated among the riverfolk of Rivercity. They provide excellent footing on slippery riverbanks, though their owners are advised to remove them before swimming, unless they wish to explore the riverbed permanently."
+msgstr "这双结实的皮靴缀有珍珠鳞片和贝壳饰物，据说这一传统源自河城的河民。它们在湿滑的河岸上有极佳的抓地力，但主人最好在游泳前脱掉，除非想永远留在河底探索。"
+
+msgid "These well-worn boots have carried countless travelers across muddy roads, rocky hills, and forgotten ruins. Held together by leather patches, braided cords, and sheer determination, they may not survive another thousand miles, but neither might their wearer."
+msgstr "这双穿旧了的靴子载着无数旅人走过泥泞的道路、碎石的山丘和被遗忘的废墟。靠着皮补丁、编绳和顽强的意志才没散架，它们也许撑不过下一个千里之遥，不过穿它们的人大概也一样。"
+
+msgid "This battered helmet is assembled from overlapping sheets of scrap metal, with a curtain of iron rings protecting the neck and face. Its many dents suggest a long history of combat, though whether its previous owners survived remains a matter of speculation."
+msgstr "这顶破旧的头盔用层层叠叠的废铁皮拼成，脖颈和脸部垂着一圈铁环作保护。上面无数的凹痕说明它久经沙场，至于前任主人们是否活了下来，就只能靠猜了。"
+
+msgid "This iron helmet is concealed beneath a weathered hood, offering protection from both enemy blades and the merciless desert sun. The golden sun pendant is a common good-luck charm among travelers, though it does little to discourage hungry desert creatures."
+msgstr "这顶铁盔藏在一件风化的兜帽之下，既能挡住敌人的刀剑，也能挡住沙漠毫不留情的烈日。金色的太阳吊坠是旅人们常见的幸运符，但吓不跑饥饿的沙漠生物。"
+
+msgid "This peculiar hood is reinforced with overlapping fragments of enchanted glass, each reflecting light in strange, iridescent patterns. The delicate chimes produced by its crystal ornaments are said to ward off evil spirits, although most adventurers find them considerably more effective at attracting unwanted attention."
+msgstr "这顶奇特的兜帽用相互重叠的附魔玻璃碎片加固，每一片都在折射出奇异的虹彩。水晶饰物发出的清脆叮当声，据说能驱赶恶灵，不过大多数冒险者发现，它们招来不必要注意的效果要好得多。"
+
+msgid "This sturdy helmet features a reinforced bronze dome and overlapping plates designed to protect the sides of the head and neck. Its battered surface bears the marks of countless blows, proving that even a dented helmet is preferable to a cracked skull."
+msgstr "这顶结实的头盔拥有加固的青铜圆顶和层层叠叠的甲片，用来保护头部两侧和脖颈。它残破的表面留着无数次重击的痕迹，证明了凹陷的头盔总比碎裂的头骨强。"
+
+msgid "This weathered leather cap is adorned with thin crystal fragments said to originate from the depths of the Fairy Forest. Some travelers believe the crystals help ward off mischievous fairies, while others suspect they merely give the little creatures something shiny to steal."
+msgstr "这顶风化的皮帽缀有薄薄的水晶碎片，据说来自仙灵森林深处。一些旅人相信这些水晶能驱赶爱捣蛋的小精灵，另一些人则怀疑，它们只是给小家伙们多提供了一样可偷的亮闪闪的东西。"
+
+msgid "Wanderer's Leather Boots"
+msgstr "流浪者皮靴"
+
+msgid "Wanderer's Leather Helmet"
+msgstr "流浪者皮盔"
+
+msgid "Wanderer's Leather Vest"
+msgstr "流浪者皮背心"
+
+msgid "Wooden Armor"
+msgstr "木甲"
+
+msgid "Wooden Boots"
+msgstr "木靴"
+
+msgid "Wooden Helmet"
+msgstr "木盔"
+
+msgid "Worn by desert wanderers and caravan guards, this iron chainmail is wrapped in sun-bleached cloth to shield its wearer from the scorching heat and drifting sands. Though its rusty links have seen better days, it remains a trusted companion on the long roads across the desert."
+msgstr "沙漠流浪者和商队护卫穿着这副铁锁甲，外面裹着被太阳晒得发白的布，用来抵挡灼人的酷热和漫天的流沙。虽然锁环已生锈，大不如前，它依然是漫长沙漠旅途中值得信赖的伙伴。"

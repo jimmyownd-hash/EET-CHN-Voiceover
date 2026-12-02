@@ -1,0 +1,10 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgid "An explosion"
+msgstr "一次爆炸"
+
+msgid "No foe will come back here after what happened. This dungeon cannot be reset."
+msgstr "发生了那件事之后，再没有敌人会回到这里。这座地城无法重置。"
