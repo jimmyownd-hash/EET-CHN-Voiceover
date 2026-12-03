@@ -1,0 +1,37 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgid "A second signal answers on the web. It is too faint to follow while this hive lives."
+msgstr "网上有第二道信号回应。这个巢还活着的时候，它太微弱，追不上。"
+
+msgid "The second signal is clear now: a frozen moon, further out on the web."
+msgstr "第二道信号现在清楚了：网的更远处，有一颗冰封的卫星。"
+
+msgid "The Lantern stays on Hesper"
+msgstr "提灯留在赫斯珀"
+
+msgid "The cradles hum. A grafted limb tears free of the first and sews itself into the Sin-Harvester."
+msgstr "摇篮嗡嗡作响。一条嫁接的肢体从第一具身上挣脱，把自己缝进了罪孽收割者。"
+
+msgid "The second graft takes. The Sin-Harvester moves faster now."
+msgstr "第二处嫁接成功了。罪孽收割者现在动得更快了。"
+
+msgid "Burn the Pods: Kreegfall"
+msgstr "焚烧孵化荚：克里根陨地"
+
+msgid "Burn the Pods: the Shelf"
+msgstr "焚烧孵化荚：台地"
+
+msgid "Cut out the Gullet"
+msgstr "割除巨喉"
+
+msgid "Break the Gap Fort"
+msgstr "攻破隘口要塞"
+
+msgid "Pod destroyed. {count} of 12."
+msgstr "孵化荚已摧毁。{count}/12。"
+
+msgid "Pod destroyed. {count} of 8 on the Shelf."
+msgstr "孵化荚已摧毁。台地上 {count}/8。"
