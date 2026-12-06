@@ -1,0 +1,1141 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgid "Baa Temple"
+msgstr "羊鸣庙"
+
+msgid "Bandits"
+msgstr "强盗"
+
+msgid "Sea Travel"
+msgstr "海上旅行"
+
+msgid "Prince Nicolai"
+msgstr "尼古拉王子"
+
+msgid "Solstices"
+msgstr "至日"
+
+msgid "Apprentice Mages"
+msgstr "见习法师"
+
+msgid "Curses"
+msgstr "诅咒"
+
+msgid "Treasure"
+msgstr "宝藏"
+
+msgid "Magicians"
+msgstr "魔术师"
+
+msgid "Town Fountains"
+msgstr "城镇喷泉"
+
+msgid "Goblin Raiders"
+msgstr "哥布林掠夺者"
+
+msgid "Fruit Trees"
+msgstr "果树"
+
+msgid "Islands"
+msgstr "群岛"
+
+msgid "Regnan Pirates"
+msgstr "雷格那海盗"
+
+msgid "Berserker's Fury"
+msgstr "狂战士之怒"
+
+msgid "Taxes"
+msgstr "税收"
+
+msgid "Fountain of Magic"
+msgstr "魔法喷泉"
+
+msgid "Water Elementals"
+msgstr "水元素"
+
+msgid "Recipe"
+msgstr "配方"
+
+msgid "Vigilantes"
+msgstr "治安团"
+
+msgid "Trade"
+msgstr "贸易"
+
+msgid "Memory"
+msgstr "记忆"
+
+msgid "Succession War"
+msgstr "王位争夺战争"
+
+msgid "Lord of Mist"
+msgstr "浓雾领主"
+
+msgid "Alamos"
+msgstr "阿拉莫斯"
+
+msgid "Rocklin"
+msgstr "罗克林"
+
+msgid "Iron Mines"
+msgstr "铁矿"
+
+msgid "Nicolai"
+msgstr "尼古拉"
+
+msgid "Corlagon"
+msgstr "科拉根"
+
+msgid "Yacht"
+msgstr "游艇"
+
+msgid "Lizardmen"
+msgstr "蜥蜴人"
+
+msgid "Lord Corlagon"
+msgstr "科拉根爵士"
+
+msgid "Circus of the Sun"
+msgstr "太阳马戏团"
+
+msgid "Highwaymen"
+msgstr "拦路强盗"
+
+msgid "The Swamp"
+msgstr "沼泽"
+
+msgid "Dragoons"
+msgstr "龙骑兵"
+
+msgid "Stephan Biggs"
+msgstr "斯蒂芬·比格斯"
+
+msgid "Merchants"
+msgstr "商人"
+
+msgid "Order of the Fist"
+msgstr "神拳会"
+
+msgid "Pirate Treasure"
+msgstr "海盗宝藏"
+
+msgid "Celestial Order"
+msgstr "天界教团"
+
+msgid "The Warlord"
+msgstr "军阀"
+
+msgid "Light and Dark"
+msgstr "光明与黑暗"
+
+msgid "Druids"
+msgstr "德鲁伊"
+
+msgid "Equinoxes"
+msgstr "分日"
+
+msgid "Sir John Silver"
+msgstr "约翰·席尔瓦爵士"
+
+msgid "Netherworld Ties"
+msgstr "与地下世界的联系"
+
+msgid "Terrax"
+msgstr "德里克丝"
+
+msgid "Old Temple"
+msgstr "古老神殿"
+
+msgid "Sewers"
+msgstr "下水道"
+
+msgid "Icewind Pass"
+msgstr "冰风隘口"
+
+msgid "Sewer Entrance"
+msgstr "下水道入口"
+
+msgid "Village of Rockham"
+msgstr "罗克汉姆村"
+
+msgid "Ethric's Tomb"
+msgstr "埃斯里克之墓"
+
+msgid "Mercenary Stronghold"
+msgstr "佣兵要塞"
+
+msgid "Glimmervale Lake"
+msgstr "微光谷湖"
+
+msgid "Baa in the Sewer"
+msgstr "下水道里的羊鸣"
+
+msgid "Prince of Thieves"
+msgstr "盗贼王子"
+
+msgid "Liches"
+msgstr "巫妖"
+
+msgid "Timothy O'Hoolihan"
+msgstr "蒂莫西·奥胡利汉"
+
+msgid "Long winter"
+msgstr "漫长的冬天"
+
+msgid "Dragon Towers"
+msgstr "龙塔"
+
+msgid "Passes"
+msgstr "隘口"
+
+msgid "Winter from Baa"
+msgstr "羊鸣之冬"
+
+msgid "Hermits"
+msgstr "隐士"
+
+msgid "Secret Pass"
+msgstr "秘密隘口"
+
+msgid "Abdul's Resort Isle"
+msgstr "阿卜杜度假岛"
+
+msgid "Star Island"
+msgstr "星岛"
+
+msgid "Dragons"
+msgstr "龙"
+
+msgid "Western Trade Road"
+msgstr "西部商路"
+
+msgid "Rangers"
+msgstr "游骑兵"
+
+msgid "Superior Temple"
+msgstr "高级神殿"
+
+msgid "Battle of Edenbrook"
+msgstr "埃登布鲁克之战"
+
+msgid "Battle at Kriegspire"
+msgstr "克里格斯之战"
+
+msgid "Death Knights"
+msgstr "死亡骑士"
+
+msgid "Pleasant valley"
+msgstr "宜人谷"
+
+msgid "The Blight"
+msgstr "枯萎病"
+
+msgid "Sweet Water Pass"
+msgstr "甜水隘口"
+
+msgid "Hive"
+msgstr "蜂巢"
+
+msgid "Blackwoode"
+msgstr "黑森林"
+
+msgid "Night of Shooting Stars"
+msgstr "流星雨之夜"
+
+msgid "Lair of the Devils"
+msgstr "魔鬼巢穴"
+
+msgid "Agents of Baa"
+msgstr "羊鸣的爪牙"
+
+msgid "Devils and Baa"
+msgstr "魔鬼与羊鸣"
+
+msgid "Traitor on the Council"
+msgstr "议会里的叛徒"
+
+msgid "Disasters"
+msgstr "灾难"
+
+msgid "Legend of the Crossing"
+msgstr "渡口的传说"
+
+msgid "Magic Shops"
+msgstr "魔法商店"
+
+msgid "Treasures"
+msgstr "宝物"
+
+msgid "Western Wastes"
+msgstr "西部荒原"
+
+msgid "Eastern Seaboard"
+msgstr "东部海岸"
+
+msgid "Travel Seasons"
+msgstr "旅行季节"
+
+msgid "Sea Serpents"
+msgstr "海蛇"
+
+msgid "Alchemy Basics"
+msgstr "炼金术入门"
+
+msgid "Advanced Alchemy"
+msgstr "高级炼金术"
+
+msgid "Battle Tactics"
+msgstr "作战战术"
+
+msgid "Magic Weapons"
+msgstr "魔法武器"
+
+msgid "Elemental Spells"
+msgstr "元素魔法"
+
+msgid "Star Lake"
+msgstr "星湖"
+
+msgid "The Ironfist Code"
+msgstr "艾恩法斯特法典"
+
+msgid "Lords"
+msgstr "领主"
+
+msgid "Locks"
+msgstr "锁"
+
+msgid "Magical Locks "
+msgstr "魔法锁"
+
+msgid "Positive Thinking"
+msgstr "积极思考"
+
+msgid "Wastelands"
+msgstr "荒原"
+
+msgid "Accountancy"
+msgstr "会计"
+
+msgid "Evil Tidings"
+msgstr "邪恶的消息"
+
+msgid "Roland's Last Supper"
+msgstr "罗兰德的最后晚餐"
+
+msgid "Centaurs"
+msgstr "半人马"
+
+msgid "Retrograde"
+msgstr "逆行"
+
+msgid "Mountains"
+msgstr "山脉"
+
+msgid "Drowning"
+msgstr "溺水"
+
+msgid "Church of the Sun"
+msgstr "太阳教会"
+
+msgid "Walk on Water"
+msgstr "水上行走"
+
+msgid "Cutlasses"
+msgstr "短刀"
+
+msgid "Chadwick"
+msgstr "查德威克"
+
+msgid "Games of Chance"
+msgstr "赌博游戏"
+
+msgid "Begging"
+msgstr "乞讨"
+
+msgid "Nicolai "
+msgstr "尼古拉"
+
+msgid "Work"
+msgstr "工作"
+
+msgid "Cold Weather"
+msgstr "寒冷天气"
+
+msgid "Heavenly Forge"
+msgstr "天堂铸造厂"
+
+msgid "Hot Fires"
+msgstr "熊熊烈火"
+
+msgid "Magical Boots"
+msgstr "魔法靴"
+
+msgid "Grain Prices"
+msgstr "谷物价格"
+
+msgid "Enchanting"
+msgstr "附魔"
+
+msgid "Marble"
+msgstr "大理石"
+
+msgid "Joke of the Day"
+msgstr "每日笑话"
+
+msgid "Fencing"
+msgstr "击剑"
+
+msgid "Pushy Nobles"
+msgstr "霸道的贵族"
+
+msgid "Upstart Religions"
+msgstr "新兴宗教"
+
+msgid "Fellow Travelers"
+msgstr "旅伴"
+
+msgid "School"
+msgstr "学校"
+
+msgid "Hiring smiths"
+msgstr "雇用铁匠"
+
+msgid "Lloyd's Beacon items"
+msgstr "劳埃德信标物品"
+
+msgid "Herbs"
+msgstr "草药"
+
+msgid "Enemies "
+msgstr "敌人"
+
+msgid "Healing Alternatives"
+msgstr "其他疗法"
+
+msgid "Guild of the Self"
+msgstr "自我魔法行会"
+
+msgid "Experts and Masters"
+msgstr "专家与大师"
+
+msgid "Opponents"
+msgstr "对手"
+
+msgid "Ancient Weapons"
+msgstr "远古武器"
+
+msgid "The Wonders of Mass Distortion"
+msgstr "群体扭曲的奇妙"
+
+msgid "Banks"
+msgstr "银行"
+
+msgid "Desert Villagers"
+msgstr "沙漠村民"
+
+msgid "Underworld"
+msgstr "地下世界"
+
+msgid "Secret Doors"
+msgstr "暗门"
+
+msgid "Wise Men"
+msgstr "智者"
+
+msgid "Packing your Goods"
+msgstr "打包货物"
+
+msgid "Resting Safety"
+msgstr "休息安全"
+
+msgid "Shady Dealings"
+msgstr "黑市交易"
+
+msgid "Expenses"
+msgstr "开销"
+
+msgid "Favorite Dishes"
+msgstr "拿手菜"
+
+msgid "Swamp Travel"
+msgstr "穿越沼泽"
+
+msgid "Rats and Children"
+msgstr "老鼠和孩子"
+
+msgid "Tridents"
+msgstr "三叉戟"
+
+msgid "Council's Cache"
+msgstr "议会的藏宝处"
+
+msgid "Palm Reading"
+msgstr "看手相"
+
+msgid "Karigor"
+msgstr "卡力格"
+
+msgid "Baa"
+msgstr "羊鸣"
+
+msgid "Mandate of Heaven"
+msgstr "天堂之令"
+
+msgid "Armies"
+msgstr "军队"
+
+msgid "Markets"
+msgstr "市场"
+
+msgid "Dragonhide"
+msgstr "龙皮"
+
+msgid "Tanning"
+msgstr "鞣制"
+
+msgid "Bloodsuckers"
+msgstr "吸血鬼"
+
+msgid "Shrines"
+msgstr "圣坛"
+
+msgid "Church of the Moon"
+msgstr "月亮教会"
+
+msgid "Pushing Paper"
+msgstr "文书工作"
+
+msgid "Sleeping"
+msgstr "睡觉"
+
+msgid "Mandate Nonsense"
+msgstr "天堂之令的无稽之谈"
+
+msgid "Free Healing"
+msgstr "免费治疗"
+
+msgid "Broken Items"
+msgstr "损坏的物品"
+
+msgid "Magic Abilities"
+msgstr "魔法能力"
+
+msgid "Volcanic Island"
+msgstr "火山岛"
+
+msgid "The Royal Yacht"
+msgstr "皇家游艇"
+
+msgid "Learning Spells"
+msgstr "学习魔法"
+
+msgid "Initiative"
+msgstr "主动性"
+
+msgid "Specialization"
+msgstr "专精"
+
+msgid "Spells of protection"
+msgstr "防护魔法"
+
+msgid "Terrax's Crystal"
+msgstr "德里克丝的水晶"
+
+msgid "Thief Guilds"
+msgstr "盗贼公会"
+
+msgid "Council Members"
+msgstr "议会成员"
+
+msgid "Magic Armor"
+msgstr "魔法护甲"
+
+msgid "Jerrad"
+msgstr "杰拉德"
+
+msgid "A Fool's services"
+msgstr "傻瓜的服务"
+
+msgid "Temple in Free Haven"
+msgstr "自由天堂的神庙"
+
+msgid "Pack Rats"
+msgstr "爱囤东西的人"
+
+msgid "Resting"
+msgstr "休息"
+
+msgid "Economy"
+msgstr "经济"
+
+msgid "Evil Temples"
+msgstr "邪恶神殿"
+
+msgid "Temples of Baa"
+msgstr "羊鸣神殿"
+
+msgid "Guardian Angel"
+msgstr "守护天使"
+
+msgid "False Prophets"
+msgstr "假先知"
+
+msgid "Savage Beasts"
+msgstr "野兽"
+
+msgid "Imperial Taxation"
+msgstr "帝国税收"
+
+msgid "Doom!"
+msgstr "末日！"
+
+msgid "Baa Cloaks"
+msgstr "羊鸣斗篷"
+
+msgid "Bribes"
+msgstr "贿赂"
+
+msgid "Fossils"
+msgstr "化石"
+
+msgid "Clothes"
+msgstr "衣服"
+
+msgid "Water Mills"
+msgstr "水磨"
+
+msgid "Heavenly Forges"
+msgstr "天堂铸造厂"
+
+msgid "Jade"
+msgstr "翡翠"
+
+msgid "Traps"
+msgstr "陷阱"
+
+msgid "Cow Tipping"
+msgstr "掀牛"
+
+msgid "Ivan Seling"
+msgstr "伊凡·塞林"
+
+msgid "Rubber Stamps"
+msgstr "橡胶邮票"
+
+msgid "The King"
+msgstr "国王"
+
+msgid "Equinoxes and Solstices"
+msgstr "分日与至日"
+
+msgid "Black and White"
+msgstr "黑与白"
+
+msgid "Abdul's Discount Island Resort"
+msgstr "阿卜杜的折扣度假岛"
+
+msgid "Druids "
+msgstr "德鲁伊"
+
+msgid "Sentinels "
+msgstr "哨兵"
+
+msgid "Free Haven's Temple"
+msgstr "自由天堂的神庙"
+
+msgid "First Aid"
+msgstr "急救"
+
+msgid "Training Centers"
+msgstr "训练中心"
+
+msgid "Combo weapons"
+msgstr "复合武器"
+
+msgid "Travelling Spells"
+msgstr "旅行魔法"
+
+msgid "Flying Eyes"
+msgstr "飞眼怪"
+
+msgid "Self Magic Guilds"
+msgstr "自我魔法行会"
+
+msgid "Abdul's Discounts"
+msgstr "阿卜杜的折扣"
+
+msgid "Jail Sentences"
+msgstr "刑期"
+
+msgid "Undesirables"
+msgstr "不受欢迎的人"
+
+msgid "Danger"
+msgstr "危险"
+
+msgid "Treasure Map"
+msgstr "藏宝图"
+
+msgid "Death and Taxes"
+msgstr "死亡与税收"
+
+msgid "Herbs from Regna"
+msgstr "雷格那的草药"
+
+msgid "Food Prices"
+msgstr "食品价格"
+
+msgid "Island travel"
+msgstr "岛际旅行"
+
+msgid "Flight Spells"
+msgstr "飞行魔法"
+
+msgid "Hareck IX"
+msgstr "海里克九世"
+
+msgid "Repairing"
+msgstr "修理"
+
+msgid "Fear and Love"
+msgstr "恐惧与爱"
+
+msgid "Organized Crime"
+msgstr "有组织犯罪"
+
+msgid "Thieves' Guilds"
+msgstr "盗贼公会"
+
+msgid "Indigo"
+msgstr "靛蓝"
+
+msgid "Entertainment"
+msgstr "娱乐"
+
+msgid "Rivers"
+msgstr "河流"
+
+msgid "Barrels"
+msgstr "木桶"
+
+msgid "Paints"
+msgstr "颜料"
+
+msgid "Hobnail Boots"
+msgstr "钉靴"
+
+msgid "Flour"
+msgstr "面粉"
+
+msgid "Cabinets"
+msgstr "橱柜"
+
+msgid "Flagstones"
+msgstr "石板"
+
+msgid "Dark Days"
+msgstr "黑暗的日子"
+
+msgid "Dictation"
+msgstr "口述"
+
+msgid "Ironfist Dynasty"
+msgstr "艾恩法斯特王朝"
+
+msgid "Supreme Temple"
+msgstr "至高神殿"
+
+msgid "Magic Guilds"
+msgstr "魔法行会"
+
+msgid "The Island of Mist"
+msgstr "浓雾岛"
+
+msgid "Swamps"
+msgstr "沼泽"
+
+msgid "Magic Portals"
+msgstr "魔法传送门"
+
+msgid "Buried Treasure"
+msgstr "埋藏的宝藏"
+
+msgid "Isle of the Hermit"
+msgstr "隐士岛"
+
+msgid "Necromancy"
+msgstr "死灵魔法"
+
+msgid "Thief and Mercenary Guilds"
+msgstr "盗贼与佣兵公会"
+
+msgid "Generalization"
+msgstr "通才"
+
+msgid "Magic resistance"
+msgstr "魔法抗性"
+
+msgid "Magical Staves"
+msgstr "魔法法杖"
+
+msgid "General Stores"
+msgstr "杂货店"
+
+msgid "Stores"
+msgstr "商店"
+
+msgid "City Councils"
+msgstr "市议会"
+
+msgid "Chimney Sweeps"
+msgstr "烟囱清扫工"
+
+msgid "Thieves' Guild"
+msgstr "盗贼公会"
+
+msgid "Bridge Deed"
+msgstr "桥梁地契"
+
+msgid "Castle Ironfist "
+msgstr "铁拳城堡"
+
+msgid "Roads"
+msgstr "道路"
+
+msgid "Inns"
+msgstr "旅店"
+
+msgid "Resurrection Bills"
+msgstr "复活费用"
+
+msgid "Investing"
+msgstr "投资"
+
+msgid "Food Supply"
+msgstr "食物供应"
+
+msgid "Horseshoes"
+msgstr "马蹄铁"
+
+msgid "Archibald Statue"
+msgstr "阿基巴德雕像"
+
+msgid "Dawn and Dusk"
+msgstr "黎明与黄昏"
+
+msgid "Healing Potions"
+msgstr "治疗药水"
+
+msgid "Ruin of Sweet Water"
+msgstr "甜水镇的废墟"
+
+msgid "Regnan smithies"
+msgstr "雷格那铁匠铺"
+
+msgid "Roland's Expedition"
+msgstr "罗兰德远征"
+
+msgid "Astrology"
+msgstr "占星术"
+
+msgid "Listening"
+msgstr "倾听"
+
+msgid "Graves"
+msgstr "坟墓"
+
+msgid "Produce Prices"
+msgstr "农产品价格"
+
+msgid "Liquids"
+msgstr "液体"
+
+msgid "Spinning Patterns"
+msgstr "纺织花样"
+
+msgid "Dyes"
+msgstr "染料"
+
+msgid "Will of the Gods"
+msgstr "神的旨意"
+
+msgid "Mice"
+msgstr "老鼠"
+
+msgid "Fur"
+msgstr "毛皮"
+
+msgid "Poaching"
+msgstr "偷猎"
+
+msgid "Game"
+msgstr "猎物"
+
+msgid "Records"
+msgstr "记录"
+
+msgid "Unrest"
+msgstr "动荡"
+
+msgid "Chimney Sweeper"
+msgstr "烟囱清扫工"
+
+msgid "Sabotage of Summer"
+msgstr "夏季的破坏"
+
+msgid "Boats"
+msgstr "船只"
+
+msgid "Dragons' Gold"
+msgstr "龙之金"
+
+msgid "Cursed items"
+msgstr "受诅咒的物品"
+
+msgid "High Noon"
+msgstr "正午"
+
+msgid "Desert"
+msgstr "沙漠"
+
+msgid "Water Walking "
+msgstr "水上行走"
+
+msgid "Healing Touch"
+msgstr "治疗之触"
+
+msgid "Teachers"
+msgstr "教师"
+
+msgid "The Glory of the Mace"
+msgstr "钉锤的荣耀"
+
+msgid "Prices"
+msgstr "物价"
+
+msgid "The Pyramid "
+msgstr "金字塔"
+
+msgid "Low Character"
+msgstr "低劣品行"
+
+msgid "Monsters "
+msgstr "怪物"
+
+msgid "Shooting Stars"
+msgstr "流星"
+
+msgid "Snow"
+msgstr "雪"
+
+msgid "Benefit of Rest"
+msgstr "休息的益处"
+
+msgid "Fortune"
+msgstr "财富"
+
+msgid "Western Areas"
+msgstr "西部地区"
+
+msgid "Create Food Spell"
+msgstr "造食术"
+
+msgid "The Crossing"
+msgstr "渡口"
+
+msgid "The Gods"
+msgstr "众神"
+
+msgid "Fall of Roland"
+msgstr "罗兰德的陷落"
+
+msgid "Travel Times"
+msgstr "旅行时间"
+
+msgid "Arms Shipments"
+msgstr "武器运输"
+
+msgid "Witches"
+msgstr "女巫"
+
+msgid "Threats"
+msgstr "威胁"
+
+msgid "Bridge"
+msgstr "桥"
+
+msgid "Fetzil "
+msgstr "费策尔"
+
+msgid "Cotton"
+msgstr "棉花"
+
+msgid "Farm Help"
+msgstr "农场帮工"
+
+msgid "Labor"
+msgstr "劳动"
+
+msgid "Secret Passages"
+msgstr "秘密通道"
+
+msgid "Statues at Star Lake"
+msgstr "星湖的雕像"
+
+msgid "Spooked Animals"
+msgstr "受惊的动物"
+
+msgid "Wretch"
+msgstr "可怜虫"
+
+msgid "Notoriety"
+msgstr "恶名"
+
+msgid "Library at Karigor"
+msgstr "卡力格的图书馆"
+
+msgid "Patience"
+msgstr "耐心"
+
+msgid "Meteors"
+msgstr "流星"
+
+msgid "Madness"
+msgstr "疯狂"
+
+msgid "Fighting"
+msgstr "战斗"
+
+msgid "Recharging Wands"
+msgstr "魔杖充能"
+
+msgid "Civilization"
+msgstr "文明"
+
+msgid "Horses"
+msgstr "马"
+
+msgid "Magic Transportation"
+msgstr "魔法运输"
+
+msgid "Water Walking Spells"
+msgstr "水上行走魔法"
+
+msgid "Disease and Poison"
+msgstr "疾病与毒药"
+
+msgid "Mental Attacks"
+msgstr "精神攻击"
+
+msgid "Gharik"
+msgstr "加里克"
+
+msgid "Elemental Magic Guilds"
+msgstr "元素魔法行会"
+
+msgid "Speculation"
+msgstr "投机"
+
+msgid "Law and Jail"
+msgstr "法律与监狱"
+
+msgid "Negotiating"
+msgstr "谈判"
+
+msgid "Find a Penny"
+msgstr "捡到一分钱"
+
+msgid "Talking"
+msgstr "交谈"
+
+msgid "Eric Von Stromgard"
+msgstr "埃里克·冯·斯特朗加德"
+
+msgid "Cost of Food"
+msgstr "食物开销"
+
+msgid "Price of riding"
+msgstr "骑乘价格"
+
+msgid "Songs"
+msgstr "歌曲"
+
+msgid "Music of the Spheres"
+msgstr "天体之音"
+
+msgid "Water walking Spells"
+msgstr "水上行走魔法"
+
+msgid "Flying"
+msgstr "飞行"
+
+msgid "Retreat"
+msgstr "撤退"
+
+msgid "Self Improvement"
+msgstr "自我提升"
+
+msgid "Special Locations"
+msgstr "特殊地点"
+
+msgid "Tarot Cards"
+msgstr "塔罗牌"
+
+msgid "The West"
+msgstr "西部"
+
+msgid "Governor"
+msgstr "总督"
+
+msgid "Hats"
+msgstr "帽子"
+
+msgid "Time of Wonders"
+msgstr "奇迹时代"
+
+msgid "Majesty of Law"
+msgstr "法律的威严"
+
+msgid "Magic Clothes"
+msgstr "魔法衣物"
+
+msgid "Shoes"
+msgstr "鞋子"
+
+msgid "Intelligence"
+msgstr "智力"
+
+msgid "Grindstones"
+msgstr "磨石"
+
+msgid "Timber Wars"
+msgstr "木材之争"
+
+msgid "Church Design"
+msgstr "教堂设计"
+
+msgid "Cow Shortage"
+msgstr "牛短缺"
+
+msgid "Extinction"
+msgstr "灭绝"
+
+msgid "Paper"
+msgstr "纸"
+
+msgid "Holidays"
+msgstr "节日"
+
+msgid "Guards"
+msgstr "卫兵"
+
+msgid "Sundays"
+msgstr "星期日"
+
+msgid "Worship of Baa"
+msgstr "崇拜羊鸣"
